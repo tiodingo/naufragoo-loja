@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalar o NaufraGoo no ESP32 CYD — Web Flasher</title>
+<meta name="description" content="Grave o jogo NaufraGoo no seu ESP32 CYD direto pelo navegador, sem instalar programa.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(#7ec8f7 0 42%,#f7e3a1 42% 100%);color:#17324a;min-height:100vh}
+main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:clamp(30px,7vw,46px);margin:18px 0 4px;color:#0b4f7c;text-shadow:2px 2px 0 #fff}
+.sub{font-size:17px;margin:0 0 18px}
+.card{background:rgba(255,255,255,.94);border-radius:18px;padding:20px;margin:16px 0;box-shadow:0 6px 24px rgba(11,79,124,.18)}
+.card h2{margin:0 0 10px;font-size:22px}
+ul{line-height:1.65;padding-left:20px}
+.warn{background:#fff3cd;border-left:6px solid #e0a800;border-radius:10px;padding:12px 14px;line-height:1.6}
+.ok{background:#e3f6e8;border-left:6px solid #2e9e57;border-radius:10px;padding:12px 14px;line-height:1.6}
+label{display:flex;gap:10px;align-items:flex-start;line-height:1.55;margin:14px 0;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;flex:0 0 20px;margin-top:2px;accent-color:#d90429}
+button.cta{display:block;width:100%;border:0;border-radius:14px;padding:18px;font-size:20px;font-weight:800;background:#d90429;color:#fff;cursor:pointer;box-shadow:0 6px 0 #8f021b}
+button.cta[disabled]{opacity:.45;cursor:not-allowed;box-shadow:none}
+.progress{height:12px;background:#dbe7f0;border-radius:99px;overflow:hidden;margin:16px 0 8px}
+.progress i{display:block;height:100%;width:0;background:#2e9e57;transition:width .3s}
+.log{background:#0b1c2c;color:#c9f7d4;border-radius:12px;padding:14px;min-height:92px;max-height:240px;overflow:auto;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.6}
+pre{background:#0b1c2c;color:#e8f6ff;border-radius:10px;padding:12px;overflow:auto;font-size:13px}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dupla h3{margin:6px 0}
+@media(max-width:560px){.dupla{grid-template-columns:1fr}}
+a{color:#0b4f7c;font-weight:700}
+.voltar{display:inline-block;margin-top:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>🏝️ Instalar o NaufraGoo</h1>
+<p class="sub">Grave o jogo do náufrago caveirinha no seu <b>ESP32 CYD</b> direto pelo navegador, sem instalar programa nenhum.</p>
+
+<div class="card">
+<h2>⚡ Web Flasher — gravar pelo navegador</h2>
+<ul>
+<li><b>Placa certa:</b> ESP32 CYD clássico (Cheap Yellow Display), 4 MB de flash, <b>sem PSRAM</b>, tela ST7789 240×320. Não use em ESP32-S3, ESP32-C3 ou outra placa — o instalador confere o chip e recusa placa errada antes de gravar.</li>
+<li><b>Navegador compatível:</b> Google Chrome ou Microsoft Edge <b>no computador</b>, nesta página em HTTPS. Firefox, Safari e celular não têm a gravação serial.</li>
+<li>Conecte a placa no USB com <b>cabo de dados</b> e feche PlatformIO, monitor serial, Arduino IDE e qualquer programa usando a porta.</li>
+<li>Se a placa não aparecer, troque o cabo, confira o driver CH340 e tente outra porta USB.</li>
+</ul>
+<p class="warn"><b>⚠️ Aviso de backup:</b> gravar apaga o firmware que está na placa. Se ela tem algo que você quer guardar, faça primeiro o backup da flash original (passo abaixo). Sem backup, não tem volta.</p>
+<p class="ok"><b>✅ Seu progresso fica:</b> sem marcar a instalação limpa, a gravação atualiza só o jogo e <b>mantém o dia, as GooCoin, os itens, o nome, o capuz e o Wi-Fi salvos</b> na placa.</p>
+<p class="warn"><b>🧹 Instalação limpa apaga tudo:</b> marcando a opção abaixo, apaga também o progresso e as configurações, e a ilha <b>começa do zero</b> (intro completa, Dia 1). Use só para começar de novo.</p>
+<label><input type="checkbox" id="confirm" onchange="document.getElementById('btn').disabled=!this.checked"><span>Confirmo que é um <b>ESP32 CYD clássico sem PSRAM</b> e que fiz backup da flash ou aceito apagar o firmware atual.</span></label>
+<label><input type="checkbox" id="erase"><span><b>Instalação limpa (apaga tudo):</b> apagar também progresso e configurações salvas. <b>Sem marcar, tudo fica salvo.</b></span></label>
+<button class="cta" id="btn" disabled onclick="instalar()">⚡ Conectar a placa e gravar o NaufraGoo</button>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<p id="status">Pronto para conectar. Firmware do CYD de 21/12/2026, placa clássica sem PSRAM.</p>
+<div class="log" id="log">Aguardando…</div>
+</div>
+
+<div class="card">
+<h2>💾 Backup da flash original (antes de gravar)</h2>
+<p>Com o <b>esptool</b> instalado (<code>pip install esptool</code>), salve os 4 MB atuais da placa:</p>
+<div class="dupla">
+<div><h3>para Linux</h3><pre>esptool --port /dev/ttyUSB0 --baud 230400 read-flash 0x0 0x400000 backup.bin</pre></div>
+<div><h3>para Windows</h3><pre>esptool --port COM3 --baud 230400 read-flash 0x0 0x400000 backup.bin</pre>
+<p>Ache a porta COM no Gerenciador de Dispositivos e instale o driver CH340 se a placa não aparecer.</p></div>
+</div>
+</div>
+
+<div class="card">
+<h2>Depois de gravar</h2>
+<ul>
+<li>A placa reinicia sozinha: na primeira vez roda a intro do barquinho; nas próximas, mostra o nome do náufrago e o dia na ilha e continua.</li>
+<li>Para configurar nome, capuz e Wi-Fi de casa, conecte no Wi-Fi <b>NaufraGoo</b> (senha <b>goo12345</b>) e abra <b>http://192.168.4.1</b> — só na primeira vez.</li>
+<li>Compre itens na <a href="../">lojinha da ilha</a> e resgate o código na página local do aparelho.</li>
+<li>Sem CYD? Jogue no <a href="../app/">navegador e no Android</a>.</li>
+</ul>
+<p>Projeto em fase de testes, use por conta e risco. Feito pelo Rodrigo Ribeiro (dingo) com o dingoo · <a href="https://www.dingoblog.com">www.dingoblog.com</a></p>
+<a class="voltar" href="../">← Voltar para a lojinha</a>
+</div>
+</main>
+<script>
+function log(m){const el=document.getElementById('log');if(el.textContent==='Aguardando…')el.textContent='';el.textContent+=m+'\n';el.scrollTop=el.scrollHeight}
+function status(m,pct){document.getElementById('status').textContent=m;if(typeof pct==='number')document.getElementById('bar').style.width=Math.max(0,Math.min(100,pct))+'%'}
+function b64(b){const bin=atob(b);const out=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out}
+async function instalar(){
+ const btn=document.getElementById('btn');
+ const eraseAll=document.getElementById('erase').checked;
+ let transport=null;
+ try{
+  if(!window.isSecureContext)throw new Error('Esta página precisa estar em HTTPS para gravar pelo navegador.');
+  if(!('serial' in navigator))throw new Error('Este navegador não tem gravação serial. Abra no Google Chrome ou Microsoft Edge no computador.');
+  btn.disabled=true;
+  status('Baixando o firmware do NaufraGoo…',3);log('Baixando firmware.json…');
+  const resp=await fetch('firmware.json',{cache:'no-store'});
+  if(!resp.ok)throw new Error('Não consegui baixar o firmware (HTTP '+resp.status+').');
+  const fw=await resp.json();
+  const parts=fw.parts.map(p=>({data:b64(p.data),address:p.offset,name:p.name,size:p.size}));
+  const total=parts.reduce((a,p)=>a+p.size,0);
+  log('Firmware '+fw.version+' pronto: '+(total/1024).toFixed(0)+' KB em '+parts.length+' partes.');
+  status('Escolha a porta serial da placa CYD…',6);
+  const port=await navigator.serial.requestPort();
+  log('Carregando o gravador serial do navegador…');
+  const {ESPLoader,Transport}=await import('https://unpkg.com/esptool-js/bundle.js');
+  transport=new Transport(port,true);
+  const terminal={clean(){},writeLine(d){log(d)},write(d){log(d)}};
+  const loader=new ESPLoader({transport,baudrate:230400,terminal,debugLogging:false});
+  status('Conectando na placa…',10);
+  const chip=await loader.main();
+  log('Placa detectada: '+chip);
+  if(!/^ESP32($|[^0-9A-Za-z])/.test(chip)||/ESP32-(S2|S3|C2|C3|C6|H2|P4)/.test(chip)){
+   throw new Error('Placa detectada: '+chip+'. O NaufraGoo é só para o ESP32 CYD clássico, sem PSRAM. Nada foi gravado.');
+  }
+  status('Gravando o NaufraGoo… não desligue a placa nem feche a página.',12);
+  const sizes=parts.map(p=>p.size);
+  await loader.writeFlash({
+   fileArray:parts.map(p=>({data:p.data,address:p.address})),
+   flashMode:fw.flashMode||'dio',flashFreq:fw.flashFreq||'40m',flashSize:fw.flashSize||'4MB',
+   eraseAll,compress:true,
+   reportProgress:(fileIndex,written,totalFile)=>{
+    const before=sizes.slice(0,fileIndex).reduce((a,b)=>a+b,0);
+    status('Gravando '+parts[fileIndex].name+'… '+Math.round((written/totalFile)*100)+'%',12+Math.round(((before+written)/total)*84));
+   }
+  });
+  status('Gravado! Reiniciando a placa…',98);log('Gravação concluída. Reiniciando…');
+  await loader.after('hard_reset');
+  status('Pronto! O NaufraGoo deve aparecer na tela: intro do barquinho ou o nome e o dia na ilha.',100);
+  log('Pronto! Se a tela ficar com cor trocada, sua revisão de CYD usa outro painel; conte pra gente no GitHub.');
+ }catch(err){
+  const msg=(err&&err.message)?err.message:String(err);
+  status('Não gravou: '+msg,0);log('ERRO: '+msg);
+  log('Confira: placa CYD clássica, cabo de dados, porta livre, Chrome/Edge em HTTPS. Se não conectar, segure BOOT, toque em RESET, solte BOOT e tente de novo.');
+ }finally{
+  if(transport){try{await transport.disconnect()}catch(e){}}
+  btn.disabled=!document.getElementById('confirm').checked;
+ }
+}
+</script>
+</body>
+</html>

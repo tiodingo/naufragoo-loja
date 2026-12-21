@@ -77,6 +77,9 @@ lanterna de coco (3 GooCoin) e amigo caranguejo (2 GooCoin).
 - Link da loja na página local do CYD e **resgate do código nela**: item
   liberado no jogo (acessório já vestido), código marcado como usado na
   memória do aparelho. Validação local de formato, sem servidor.
+- **Instalador web** em `instalar/`: grava o firmware atual do CYD pelo
+  navegador (Web Serial, Chrome/Edge), recusando placa que não seja o
+  ESP32 clássico e preservando o progresso salvo sem a instalação limpa.
 
 ### 🔧 Em andamento
 
@@ -125,19 +128,22 @@ conforme a ilha ganha vida.
 - **95%** — NaufraGoo também no celular: app web instalável em
   https://tiodingo.github.io/naufragoo-loja/app/ , com cadastro com nome,
   5 GooCoin grátis de boas-vindas e compra de itens com as moedas do jogo.
-- **98%** — **status atual:** app **v2, Tamagotchi moderno** no navegador e
-  no APK, andando juntos: ele pede fome/sede/cansaço/atenção, conversa,
-  emburra de costas, dorme na cabana por dentro (cama que melhora na
-  lojinha), caminha até onde tocar na areia, tempo acelerado, navio com
-  sinal de fumaça, pescaria variada (bota, lula, arraia, peixe esqueleto,
-  estrela, tubarão), dezenas de atividades sem repetir, expressões com
-  28 falinhas na voz clonada do Rodrigo, chuva, tempestade com raios e
-  neblina de manhã em dia ruim. Falta o teste em família de vários dias
-  para conferir a virada de dia e a moeda dos 5 dias.
+- **98%** — app **v2/v2.1, Tamagotchi moderno** no navegador e no APK:
+  fome/sede/cansaço/atenção, conversa, cabana por dentro, navio com sinal
+  de fumaça, pescaria variada, falinhas na voz clonada do Rodrigo, dia
+  salvo ao voltar e pet caranguejo.
+- **99%** — **status atual:** **instalador web (Web Flasher)** do NaufraGoo
+  para o ESP32 CYD em https://tiodingo.github.io/naufragoo-loja/instalar/ :
+  grava pelo Chrome/Edge sem instalar programa, confere se o chip é o
+  ESP32 clássico antes de gravar, mantém o progresso salvo (instalação
+  limpa opcional apaga tudo) e avisa para fazer backup antes. Falta o
+  teste em família de vários dias para conferir a virada de dia e a
+  moeda dos 5 dias.
 
 ## Links
 
 - Loja (esta página): https://tiodingo.github.io/naufragoo-loja/
 - Jogar no celular (app): https://tiodingo.github.io/naufragoo-loja/app/
+- Instalar no ESP32 CYD: https://tiodingo.github.io/naufragoo-loja/instalar/
 - Repositório: https://github.com/tiodingo/naufragoo-loja
 - Blog: www.dingoblog.com
