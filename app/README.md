@@ -19,10 +19,24 @@ colado numa imagem só.
 Pronto: o caveirinha fica na tela inicial, abre em tela cheia e funciona
 sem internet depois da primeira abertura. Sem login, sem e-mail, sem senha.
 
+## Novidades v2.1 (21/12/2026)
+
+Navio raro (6 a 15 min), falinhas sem spam nem repetição, 89 falas novas
+na voz clonada (total 117 arquivos; 113 textos com voz exata), seção para
+crianças neurodivergentes (rotina, calma, respirar fundo, cada um do seu
+jeitinho — sem promessa médica), acordar alegre/de mau humor variando,
+ronco e sem sono na cabana, personagem deitado melhorado (o mesmo
+caveirinha). Gerado dentro do gratuito do ElevenLabs (cerca de 2.948
+créditos estimados); o restante das frases ficou só em texto para gerar
+depois da renovação dos créditos. Lista completa em
+`voz/frases-propostas-v21.md`.
+
 ## Como instalar o APK de teste (família)
 
-Arquivo: `naufragoo-teste.apk` (480 KB, assinado com chave de teste/debug —
-**não é versão de Play Store**).
+Arquivo: `naufragoo-v21.apk` (1.918.122 bytes, versão 2.1/versionCode 3, assinado
+com a chave estável do projeto guardada fora do repo — **não é versão de
+Play Store**). O antigo `naufragoo-teste.apk` não tinha versionCode e o
+celular reaproveitava o download antigo com o mesmo nome; por isso o nome novo.
 
 1. Mande o arquivo pro celular (WhatsApp, cabo, como quiser) e toque nele.
 2. O Android vai avisar que é de **fonte desconhecida** e pedir permissão
@@ -145,6 +159,6 @@ em Release, se quiser.
 
 - `index.html` — o jogo inteiro (cena, cadastro, loja, resgate, config).
 - `manifest.webmanifest` + `sw.js` + ícones — instalável e offline.
-- `naufragoo-teste.apk` — instalador de teste assinado (chave debug).
+- `naufragoo-v21.apk` — instalador v2.1 assinado (chave estável fora do repo, instala por cima da v2).
 - `prints-v2/` — prints da v2 no celular e no PC.
 - `voz/` — as 28 falinhas geradas (embutidas no `index.html`).
