@@ -58,9 +58,9 @@
     },
     {
       "codigo": "BAN",
-      "descricao": "Porque todo náufrago respeitável uma hora vira pirata.",
+      "descricao": "Bandeira pirata fincada no chão, atrás da casinha: a ilha agora tem dono.",
       "id": "bandana-pirata",
-      "nome": "Bandana de pirata",
+      "nome": "Bandeira pirata",
       "preco_goocoin": 1,
       "status": "firmware_v1",
       "tipo": "visual"

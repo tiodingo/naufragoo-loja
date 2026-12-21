@@ -52,7 +52,7 @@ Preços iguais aos da lojinha dentro do jogo. Catálogo completo em
 | Fogueira maior | 3 GooCoin | Fogo alto a noite toda, espanta o frio |
 | Chapéu de palha | 1 GooCoin | Visual: estilo praiano por cima do capuz |
 | Óculos de sol | 1 GooCoin | Visual: pose de quem desistiu do resgate |
-| Bandana de pirata | 1 GooCoin | Visual: todo náufrago uma hora vira pirata |
+| Bandeira pirata | 1 GooCoin | Visual: bandeira fincada no chão, atrás da casinha |
 
 Em breve (propostos, ainda não estão no jogo): rede de descanso (4 GooCoin),
 lanterna de coco (3 GooCoin) e amigo caranguejo (2 GooCoin).
