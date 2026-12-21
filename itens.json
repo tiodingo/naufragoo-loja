@@ -1,0 +1,99 @@
+{
+  "como_ganhar": "1 GooCoin a cada 5 dias reais sobrevividos na ilha (no ESP32 CYD).",
+  "formato_codigo_resgate": "NG-<CODIGO_DO_ITEM>-<4 caracteres>, por exemplo NG-MAC-7K2P. O código é gerado na compra simulada da página e, no futuro, será digitado no jogo no CYD para liberar o item.",
+  "itens": [
+    {
+      "codigo": "RED",
+      "descricao": "Rede maior e mais resistente: o náufrago pesca mais peixe e passa menos fome.",
+      "id": "rede-pesca",
+      "nome": "Rede de pesca melhor",
+      "preco_goocoin": 2,
+      "status": "firmware_v1",
+      "tipo": "melhoria"
+    },
+    {
+      "codigo": "MAC",
+      "descricao": "Para cortar lenha de verdade, em vez de catar graveto um por um.",
+      "id": "machado",
+      "nome": "Machado",
+      "preco_goocoin": 2,
+      "status": "firmware_v1",
+      "tipo": "melhoria"
+    },
+    {
+      "codigo": "BAR",
+      "descricao": "Um teto de verdade para dormir seco quando a chuva da sua cidade chegar na ilha.",
+      "id": "barraca",
+      "nome": "Barraca",
+      "preco_goocoin": 3,
+      "status": "firmware_v1",
+      "tipo": "melhoria"
+    },
+    {
+      "codigo": "FOG",
+      "descricao": "Fogo alto a noite toda: espanta o frio e deixa a ilha bem mais bonita no escuro.",
+      "id": "fogueira-maior",
+      "nome": "Fogueira maior",
+      "preco_goocoin": 3,
+      "status": "firmware_v1",
+      "tipo": "melhoria"
+    },
+    {
+      "codigo": "CHA",
+      "descricao": "Estilo praiano clássico por cima do capuz. Sol de Matinhos não perdoa nem caveirinha.",
+      "id": "chapeu-palha",
+      "nome": "Chapéu de palha",
+      "preco_goocoin": 1,
+      "status": "firmware_v1",
+      "tipo": "visual"
+    },
+    {
+      "codigo": "OCU",
+      "descricao": "Para olhar o horizonte com pose de quem já desistiu de ser resgatado.",
+      "id": "oculos-sol",
+      "nome": "Óculos de sol",
+      "preco_goocoin": 1,
+      "status": "firmware_v1",
+      "tipo": "visual"
+    },
+    {
+      "codigo": "BAN",
+      "descricao": "Porque todo náufrago respeitável uma hora vira pirata.",
+      "id": "bandana-pirata",
+      "nome": "Bandana de pirata",
+      "preco_goocoin": 1,
+      "status": "firmware_v1",
+      "tipo": "visual"
+    },
+    {
+      "codigo": "DES",
+      "descricao": "Proposta para depois: rede amarrada entre os coqueiros para a soneca da tarde.",
+      "id": "rede-descanso",
+      "nome": "Rede de descanso",
+      "preco_goocoin": 4,
+      "status": "proposto",
+      "tipo": "visual"
+    },
+    {
+      "codigo": "LAN",
+      "descricao": "Proposta para depois: coco oco com vela dentro, luzinha tremendo na beira da praia à noite.",
+      "id": "lanterna-coco",
+      "nome": "Lanterna de coco",
+      "preco_goocoin": 3,
+      "status": "proposto",
+      "tipo": "visual"
+    },
+    {
+      "codigo": "CAR",
+      "descricao": "Proposta para depois: um caranguejinho que segue o náufrago pela areia. Companhia é tudo.",
+      "id": "amigo-caranguejo",
+      "nome": "Amigo caranguejo",
+      "preco_goocoin": 2,
+      "status": "proposto",
+      "tipo": "visual"
+    }
+  ],
+  "loja": "NaufraGoo — Loja da Ilha",
+  "moeda": "GooCoin",
+  "observacao": "Loja publicada para teste. A compra na página é simulada no navegador e gera código de resgate; a ligação com o CYD (digitar o código no jogo) é o próximo passo. Sem dinheiro de verdade por agora."
+}
