@@ -19,7 +19,9 @@ colado numa imagem só.
 Pronto: o caveirinha fica na tela inicial, abre em tela cheia e funciona
 sem internet depois da primeira abertura. Sem login, sem e-mail, sem senha.
 
-## Novidades v2.1 (21/12/2026)
+## Novidades v2.1
+- Ao voltar, mostra nome do personagem e "Dia X na ilha" (dia e progresso salvos; intro completa só na primeira vez).
+- Amigo caranguejo vira pet de verdade: segue o náufrago de ladinho pela ilha e nas atividades, aparece na cabana, reage ao toque pulando e com falinhas. (21/12/2026)
 
 Navio raro (6 a 15 min), falinhas sem spam nem repetição, 89 falas novas
 na voz clonada (total 117 arquivos; 113 textos com voz exata), seção para
