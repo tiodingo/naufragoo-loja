@@ -120,13 +120,18 @@ conforme a ilha ganha vida.
 - **85%** — loja subida para o GitHub com documentação e publicada no
   GitHub Pages.
 - **88%** — loja no ar com a mesma capa da página local do CYD.
-- **92%** — **status atual:** link da loja na página local do CYD e resgate
-  do código funcionando nela (item liberado, código usado uma vez só).
-  Falta deixar o náufrago vivendo vários dias seguidos para conferir a
-  virada de dia e a moeda dos 5 dias, e entrar mais cenas da ilha.
+- **92%** — link da loja na página local do CYD e resgate do código
+  funcionando nela (item liberado, código usado uma vez só).
+- **95%** — **status atual:** NaufraGoo também no celular: app web
+  instalável em https://tiodingo.github.io/naufragoo-loja/app/ , com
+  cadastro com nome, 5 GooCoin grátis de boas-vindas e compra de itens
+  com as moedas do jogo. Falta deixar o náufrago vivendo vários dias
+  seguidos para conferir a virada de dia e a moeda dos 5 dias, e entrar
+  mais cenas da ilha.
 
 ## Links
 
 - Loja (esta página): https://tiodingo.github.io/naufragoo-loja/
+- Jogar no celular (app): https://tiodingo.github.io/naufragoo-loja/app/
 - Repositório: https://github.com/tiodingo/naufragoo-loja
 - Blog: www.dingoblog.com

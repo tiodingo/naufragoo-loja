@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a1450">
+<title>NaufraGoo — a ilha do caveirinha</title>
+<meta name="description" content="O náufrago caveirinha de capuz vive na ilha: pesca, bebe coco, acende fogueira e espera o navio. Dia e noite pela hora de verdade.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; height: 100%; }
+  body {
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #fff6e0;
+    background: linear-gradient(180deg, #1a0a38 0%, #42186e 34%, #8a2a6e 62%, #e86a3a 100%);
+    display: flex; justify-content: center; overflow: hidden;
+  }
+  #app {
+    position: relative; width: 100%; max-width: 540px; height: 100dvh;
+    background: #2a1450; box-shadow: 0 0 60px rgba(0,0,0,.55); overflow: hidden;
+  }
+  #cena { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  /* ---------- HUD ---------- */
+  #hud {
+    position: absolute; top: 0; left: 0; right: 0; z-index: 5;
+    display: flex; gap: 6px; padding: calc(8px + env(safe-area-inset-top)) 8px 0;
+    transition: transform .7s cubic-bezier(.2,1.4,.4,1), opacity .5s;
+  }
+  body.intro #hud { transform: translateY(-90px); opacity: 0; }
+  .chip {
+    flex: 1; min-width: 0; text-align: center; background: rgba(16,10,38,.82);
+    border: 2px solid #7030b0; border-radius: 12px; padding: 5px 2px 6px;
+    font-weight: bold; font-size: 14px; line-height: 1.15; white-space: nowrap;
+    box-shadow: 0 3px 0 rgba(10,4,26,.6);
+  }
+  .chip small { display: block; font-size: 9px; letter-spacing: 1px; color: #cdbcf5; font-weight: bold; }
+  .chip .ouro { color: #ffc828; } .chip .cor { color: #ff5a6e; }
+  .chip .gota { color: #64b4ff; } .chip .raio { color: #ffc828; }
+  #chip-moedas.pulsa { animation: pulsa .45s ease; }
+  @keyframes pulsa { 40% { transform: scale(1.18); border-color: #ffc828; } }
+  /* ---------- Fala ---------- */
+  #fala {
+    position: absolute; top: calc(64px + env(safe-area-inset-top)); left: 50%; z-index: 5;
+    transform: translate(-50%, -8px); max-width: 88%; width: max-content;
+    background: rgba(255,250,238,.96); color: #2a1450; border: 3px solid #42186e;
+    border-radius: 16px; padding: 9px 16px; font-size: 16px; font-weight: bold; text-align: center;
+    box-shadow: 0 4px 0 rgba(10,4,26,.45); opacity: 0; pointer-events: none;
+    transition: opacity .3s, transform .3s;
+  }
+  #fala::after {
+    content: ""; position: absolute; left: 50%; bottom: -12px; transform: translateX(-50%);
+    border: 6px solid transparent; border-top: 8px solid #42186e; border-bottom: 0;
+  }
+  #fala.mostra { opacity: 1; transform: translate(-50%, 0); }
+  /* ---------- Barra de ações ---------- */
+  #acoes {
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: 5;
+    display: flex; gap: 8px; padding: 10px 10px calc(10px + env(safe-area-inset-bottom));
+    background: linear-gradient(180deg, rgba(26,10,56,0), rgba(26,10,56,.88) 34%);
+    transition: transform .7s cubic-bezier(.2,1.4,.4,1), opacity .5s;
+  }
+  body.intro #acoes { transform: translateY(110px); opacity: 0; }
+  .acao {
+    flex: 1; border: 3px solid #42186e; border-radius: 16px; cursor: pointer;
+    background: linear-gradient(180deg, #3a1c66, #241040); color: #fff6e0;
+    font: inherit; font-size: 13px; font-weight: bold; padding: 8px 2px 7px;
+    box-shadow: 0 4px 0 #160830; transition: transform .08s, box-shadow .08s;
+  }
+  .acao .ico { display: block; font-size: 26px; line-height: 1.15; }
+  .acao:active { transform: translateY(3px); box-shadow: 0 1px 0 #160830; }
+  .acao:disabled { opacity: .55; }
+  /* ---------- Botões e painéis ---------- */
+  .btn {
+    display: block; width: 100%; border: 3px solid #42186e; border-radius: 14px; cursor: pointer;
+    background: linear-gradient(180deg, #8a3fd6, #7030b0); color: #fff6e0;
+    font: inherit; font-size: 17px; font-weight: bold; padding: 13px 14px; text-align: center;
+    text-decoration: none; box-shadow: 0 5px 0 #42186e; transition: transform .08s, box-shadow .08s;
+  }
+  .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #42186e; }
+  .btn.ouro { background: linear-gradient(180deg, #e8a41c, #c4840a); border-color: #7a5206; box-shadow: 0 5px 0 #7a5206; }
+  .btn.verde { background: linear-gradient(180deg, #3fae5a, #2c8a44); border-color: #1a5a2c; box-shadow: 0 5px 0 #1a5a2c; }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .veu {
+    position: absolute; inset: 0; z-index: 10; background: rgba(14,6,34,.62);
+    opacity: 0; pointer-events: none; transition: opacity .3s;
+    display: flex; align-items: flex-end; justify-content: center;
+  }
+  .veu.aberto { opacity: 1; pointer-events: auto; }
+  .folha {
+    width: 100%; max-height: 88dvh; overflow-y: auto; -webkit-overflow-scrolling: touch;
+    background: linear-gradient(180deg, #fffaf0, #ffefce); color: #2a1450;
+    border-top: 5px solid #96683a; border-radius: 22px 22px 0 0;
+    padding: 14px 16px calc(18px + env(safe-area-inset-bottom));
+    transform: translateY(40px); transition: transform .35s cubic-bezier(.2,1.2,.4,1);
+  }
+  .veu.aberto .folha { transform: translateY(0); }
+  .folha h2 { margin: 2px 0 4px; font-size: 23px; color: #42186e; }
+  .folha .sub { margin: 0 0 12px; font-size: 14px; color: #5a4a78; }
+  .fechar {
+    float: right; width: 40px; height: 40px; border-radius: 12px; cursor: pointer;
+    border: 3px solid #42186e; background: #e83040; color: #fff; font-size: 18px; font-weight: bold;
+    box-shadow: 0 3px 0 #42186e;
+  }
+  .item {
+    display: flex; align-items: center; gap: 12px; background: #fff; border: 3px solid #e0cfa8;
+    border-radius: 16px; padding: 10px 12px; margin-bottom: 10px;
+  }
+  .item .ico { font-size: 34px; width: 52px; height: 52px; flex: none; display: flex;
+    align-items: center; justify-content: center; background: #fff3d6; border-radius: 14px; }
+  .item .txt { flex: 1; min-width: 0; }
+  .item .nome { font-weight: bold; font-size: 16px; }
+  .item .desc { font-size: 13px; color: #5a4a78; }
+  .item .comprar {
+    flex: none; border: 3px solid #7a5206; border-radius: 12px; cursor: pointer;
+    background: linear-gradient(180deg, #ffc828, #e8a41c); color: #4a3006;
+    font: inherit; font-weight: bold; font-size: 15px; padding: 10px 12px; box-shadow: 0 4px 0 #7a5206;
+  }
+  .item .comprar:active { transform: translateY(2px); box-shadow: 0 2px 0 #7a5206; }
+  .item .comprar:disabled { background: #e8e0d0; border-color: #b8a888; color: #8a7a5c; box-shadow: 0 4px 0 #b8a888; }
+  .item .tenho { flex: none; font-weight: bold; color: #2c8a44; font-size: 14px; padding: 0 6px; }
+  .selo { display: inline-block; background: #7030b0; color: #fff; font-size: 10px; font-weight: bold;
+    letter-spacing: 1px; border-radius: 6px; padding: 2px 7px; vertical-align: 2px; margin-left: 6px; }
+  label.campo { display: block; font-weight: bold; margin: 14px 0 5px; font-size: 15px; }
+  input[type=text] {
+    width: 100%; padding: 12px; font: inherit; font-size: 17px; color: #2a1450;
+    border: 3px solid #7030b0; border-radius: 12px; background: #fff;
+  }
+  .cores { display: flex; gap: 10px; margin-top: 4px; }
+  .cor-op {
+    flex: 1; height: 52px; border-radius: 14px; border: 4px solid rgba(42,20,80,.25); cursor: pointer;
+    font-size: 11px; font-weight: bold; color: #fff; text-shadow: 1px 1px 0 rgba(0,0,0,.5);
+    display: flex; align-items: flex-end; justify-content: center; padding-bottom: 5px;
+  }
+  .cor-op.sel { border-color: #ffc828; box-shadow: 0 0 0 3px #42186e; transform: scale(1.05); }
+  .linha { display: flex; align-items: center; gap: 10px; margin-top: 16px; font-weight: bold; font-size: 15px; }
+  .linha input { width: 24px; height: 24px; accent-color: #7030b0; flex: none; }
+  .dica { font-size: 13px; color: #5a4a78; margin: 6px 0 0; line-height: 1.45; }
+  .aviso-loja { font-size: 14px; font-weight: bold; min-height: 20px; margin: 8px 0 0; text-align: center; }
+  .pacotes { display: flex; gap: 10px; margin: 10px 0 4px; }
+  .pacote {
+    flex: 1; text-align: center; background: #fff; border: 3px dashed #c4a8e8; border-radius: 16px;
+    padding: 12px 4px; color: #5a4a78;
+  }
+  .pacote .qtd { font-size: 20px; font-weight: bold; color: #42186e; }
+  .pacote .em-breve { font-size: 11px; font-weight: bold; letter-spacing: 1px; color: #7030b0; }
+  /* ---------- Cadastro ---------- */
+  #cadastro {
+    position: absolute; inset: 0; z-index: 20; overflow-y: auto;
+    background: linear-gradient(180deg, rgba(26,10,56,.18), rgba(26,10,56,.72) 78%);
+    display: none; flex-direction: column; justify-content: flex-end;
+    padding: 18px 16px calc(18px + env(safe-area-inset-bottom));
+  }
+  #cadastro.aberto { display: flex; }
+  #cadastro .cartao {
+    background: linear-gradient(180deg, #fffaf0, #ffefce); color: #2a1450;
+    border: 4px solid #42186e; border-radius: 22px; padding: 18px 18px 20px;
+    box-shadow: 0 8px 0 rgba(10,4,26,.5); animation: sobe .55s cubic-bezier(.2,1.3,.4,1);
+  }
+  @keyframes sobe { from { transform: translateY(60px); opacity: 0; } }
+  #cadastro h1 {
+    margin: 0; text-align: center; font-size: 40px; letter-spacing: 2px; color: #ffc828;
+    text-shadow: 3px 3px 0 #42186e, 6px 6px 0 rgba(18,8,34,.35);
+  }
+  #cadastro .lema { text-align: center; font-weight: bold; color: #fff6e0; margin: 6px 0 14px;
+    text-shadow: 1px 2px 0 rgba(18,8,34,.7); font-size: 15px; }
+  #cadastro h2 { margin: 0 0 2px; font-size: 21px; color: #42186e; }
+  .presente {
+    display: flex; align-items: center; gap: 10px; margin-top: 16px;
+    background: #fff3c4; border: 3px dashed #c4840a; border-radius: 14px; padding: 10px 12px;
+    font-size: 14px; font-weight: bold; color: #6e4a06;
+  }
+  .presente .moedas { font-size: 19px; letter-spacing: 1px; white-space: nowrap; }
+  /* ---------- Presente / moedas voando ---------- */
+  #presente {
+    position: absolute; inset: 0; z-index: 30; display: none; pointer-events: none;
+    align-items: center; justify-content: center; flex-direction: column; text-align: center;
+    background: rgba(14,6,34,.45);
+  }
+  #presente.aberto { display: flex; }
+  #presente .caixa { font-size: 92px; animation: balanca .5s ease-in-out infinite alternate; }
+  @keyframes balanca { from { transform: rotate(-6deg) scale(1); } to { transform: rotate(6deg) scale(1.08); } }
+  #presente .titulo { font-size: 30px; font-weight: bold; color: #ffc828;
+    text-shadow: 3px 3px 0 #42186e; margin-top: 8px; padding: 0 20px; }
+  #presente .texto { font-size: 17px; font-weight: bold; padding: 0 28px; margin-top: 6px;
+    text-shadow: 1px 2px 0 rgba(18,8,34,.8); }
+  .moeda-voa {
+    position: absolute; z-index: 31; font-size: 34px; pointer-events: none;
+    transition: all .9s cubic-bezier(.3,-0.2,.4,1);
+  }
+  #pular {
+    position: absolute; right: 12px; bottom: calc(104px + env(safe-area-inset-bottom)); z-index: 6;
+    border: 3px solid #42186e; border-radius: 999px; background: rgba(255,250,238,.92);
+    color: #42186e; font: inherit; font-weight: bold; font-size: 14px; padding: 8px 16px; cursor: pointer;
+    display: none;
+  }
+  body.intro #pular { display: block; }
+  body.cadastrando #pular { display: none; }
+  .instalar-passos { background: #fff; border: 3px solid #e0cfa8; border-radius: 16px;
+    padding: 12px 14px; font-size: 14px; line-height: 1.55; margin-top: 10px; }
+  @media (max-width: 380px) {
+    .chip { font-size: 12px; } .acao { font-size: 11px; } .acao .ico { font-size: 22px; }
+    #cadastro h1 { font-size: 32px; }
+  }
+</style>
+</head>
+<body class="intro">
+<div id="app">
+  <canvas id="cena" width="720" height="1280"></canvas>
+
+  <div id="hud">
+    <div class="chip"><small>DIA</small><span id="hud-dia">1</span></div>
+    <div class="chip" id="chip-moedas"><small>GOOCOIN</small><span class="ouro">●</span> <span id="hud-moedas">0</span></div>
+    <div class="chip"><small>FOME</small><span class="cor">♥</span> <span id="hud-fome">80</span></div>
+    <div class="chip"><small>SEDE</small><span class="gota">◆</span> <span id="hud-sede">80</span></div>
+    <div class="chip"><small>ENERGIA</small><span class="raio">⚡</span> <span id="hud-energia">80</span></div>
+  </div>
+  <div id="fala"></div>
+  <button id="pular" type="button">Pular intro ▸</button>
+
+  <div id="acoes">
+    <button class="acao" id="btn-pescar" type="button"><span class="ico">🎣</span>Pescar</button>
+    <button class="acao" id="btn-coco" type="button"><span class="ico">🥥</span>Coco</button>
+    <button class="acao" id="btn-fogo" type="button"><span class="ico">🔥</span>Fogueira</button>
+    <button class="acao" id="btn-loja" type="button"><span class="ico">🛖</span>Loja</button>
+    <button class="acao" id="btn-config" type="button"><span class="ico">⚙️</span>Config</button>
+  </div>
+
+  <!-- Cadastro de primeira abertura -->
+  <div id="cadastro">
+    <h1>NAUFRAGOO</h1>
+    <p class="lema">a ilha do caveirinha de capuz — ele pesca, bebe coco e espera o navio</p>
+    <div class="cartao">
+      <h2>🏝️ Quem naufragou?</h2>
+      <p class="dica" style="margin-top:0">Cadastro rapidinho, só neste aparelho. Sem e-mail, sem senha.</p>
+      <label class="campo" for="cad-nome">Nome do náufrago *</label>
+      <input type="text" id="cad-nome" maxlength="14" autocomplete="off" placeholder="Ex.: Dingoo">
+      <label class="campo" for="cad-ilha">Nome da ilha <span style="color:#8a7ab8">(se quiser)</span></label>
+      <input type="text" id="cad-ilha" maxlength="18" autocomplete="off" placeholder="Ex.: Ilha do Dingoo">
+      <label class="campo">Cor do capuz</label>
+      <div class="cores" id="cad-cores"></div>
+      <div class="presente"><span class="moedas">🪙🪙🪙🪙🪙</span>
+        <span>Presente de boas-vindas: <b>5 GooCoin grátis</b> pra já comprar na lojinha!</span></div>
+      <button class="btn verde" id="cad-comecar" type="button" style="margin-top:16px;font-size:19px">Começar na ilha 🏝️</button>
+      <p class="aviso-loja" id="cad-aviso" style="color:#c42838"></p>
+    </div>
+  </div>
+
+  <!-- Presente de boas-vindas -->
+  <div id="presente">
+    <div class="caixa">🎁</div>
+    <div class="titulo">+5 GooCoin!</div>
+    <div class="texto" id="presente-texto">Presente de boas-vindas da ilha.</div>
+  </div>
+
+  <!-- Loja -->
+  <div class="veu" id="veu-loja">
+    <div class="folha">
+      <button class="fechar" data-fechar="veu-loja" type="button" aria-label="Fechar">✕</button>
+      <h2>🛖 Lojinha da ilha</h2>
+      <p class="sub">Saldo: <b><span style="color:#c4840a">●</span> <span id="loja-saldo">0</span> GooCoin</b> ·
+        ganha 1 a cada 5 dias de verdade na ilha.</p>
+      <div id="loja-itens"></div>
+      <p class="aviso-loja" id="loja-aviso"></p>
+
+      <h2 style="margin-top:20px">🪙 Pacotes de GooCoin <span class="selo">EM BREVE</span></h2>
+      <p class="sub">Um dia vai dar pra comprar pacotinho de moedas pra adiantar a ilha.
+        Por enquanto é tudo grátis, jogando.</p>
+      <div class="pacotes">
+        <div class="pacote"><div class="qtd">🪙 10</div><div class="em-breve">EM BREVE</div></div>
+        <div class="pacote"><div class="qtd">🪙 25</div><div class="em-breve">EM BREVE</div></div>
+        <div class="pacote"><div class="qtd">🪙 60</div><div class="em-breve">EM BREVE</div></div>
+      </div>
+
+      <h2 style="margin-top:20px">🎟️ Código de resgate</h2>
+      <p class="sub">Comprou na loja do projeto no GitHub? Cole o código aqui e o item entra na hora.</p>
+      <input type="text" id="resgate-codigo" maxlength="20" autocomplete="off"
+             autocapitalize="characters" spellcheck="false" placeholder="NG-BAN-7K2P">
+      <button class="btn ouro" id="btn-resgatar" type="button" style="margin-top:12px">Resgatar na ilha</button>
+      <a class="btn" href="https://tiodingo.github.io/naufragoo-loja/" target="_blank" rel="noopener"
+         style="margin-top:12px">Abrir a loja no GitHub</a>
+    </div>
+  </div>
+
+  <!-- Configurações -->
+  <div class="veu" id="veu-config">
+    <div class="folha">
+      <button class="fechar" data-fechar="veu-config" type="button" aria-label="Fechar">✕</button>
+      <h2>⚙️ Configurações</h2>
+      <p class="sub" id="config-resumo"></p>
+      <label class="campo" for="cfg-nome">Nome do náufrago</label>
+      <input type="text" id="cfg-nome" maxlength="14" autocomplete="off">
+      <label class="campo" for="cfg-ilha">Nome da ilha</label>
+      <input type="text" id="cfg-ilha" maxlength="18" autocomplete="off">
+      <label class="campo">Cor do capuz</label>
+      <div class="cores" id="cfg-cores"></div>
+      <div class="linha">
+        <input type="checkbox" id="cfg-clima">
+        <label for="cfg-clima" style="margin:0">Chover na ilha quando chover em Matinhos-PR</label>
+      </div>
+      <div class="linha">
+        <input type="checkbox" id="cfg-som">
+        <label for="cfg-som" style="margin:0">Sons do jogo</label>
+      </div>
+      <button class="btn verde" id="cfg-salvar" type="button" style="margin-top:18px">Salvar</button>
+
+      <h2 style="margin-top:24px">📱 Instalar e compartilhar</h2>
+      <div class="instalar-passos">
+        <b>Pra virar aplicativo no celular:</b><br>
+        1. Abra este link no Chrome do Android.<br>
+        2. Toque nos <b>três pontinhos ⋮</b> do navegador.<br>
+        3. Toque em <b>“Adicionar à tela inicial”</b> ou <b>“Instalar aplicativo”</b>.<br>
+        Pronto: o caveirinha fica na tela inicial, abre em tela cheia e funciona sem internet.
+        Sem baixar arquivo estranho e sem login.
+      </div>
+      <button class="btn ouro" id="btn-instalar" type="button" style="margin-top:12px;display:none">Instalar o NaufraGoo</button>
+      <button class="btn" id="btn-compartilhar" type="button" style="margin-top:12px">Compartilhar com a família</button>
+      <p class="aviso-loja" id="config-aviso"></p>
+      <p class="dica" style="text-align:center;margin-top:16px">
+        NaufraGoo · versão de teste em família · ele não morre: já é caveirinha.<br>
+        Progresso salvo só neste aparelho.</p>
+    </div>
+  </div>
+</div>
+<script>
+"use strict";
+/* NaufraGoo — versão Android (web app instalável).
+   Mesmo esquema do jogo do ESP32 CYD, cena viva em camadas animadas.
+   Progresso só no aparelho (localStorage). Sem login, sem dinheiro real. */
+const $ = id => document.getElementById(id);
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const LOJA_GITHUB = "https://tiodingo.github.io/naufragoo-loja/";
+
+const CAPUZES = [
+  { nome: "Roxo",     main: "#7030b0", dark: "#421870", light: "#9a5ae0" },
+  { nome: "Vermelho", main: "#e83040", dark: "#961428", light: "#ff7a86" },
+  { nome: "Verde",    main: "#28a050", dark: "#146030", light: "#5ad684" },
+  { nome: "Azul",     main: "#2860c8", dark: "#163a78", light: "#6ea8ff" },
+  { nome: "Preto",    main: "#3a3a48", dark: "#1c1c26", light: "#6a6a80" }
+];
+const ITENS = [
+  { id: "rede",     codigo: "RED", ico: "🎣", nome: "Rede de pesca melhor", preco: 2,
+    desc: "Pesca mais peixe e passa menos fome." },
+  { id: "machado",  codigo: "MAC", ico: "🪓", nome: "Machado", preco: 2,
+    desc: "Coco e lenha bem mais fáceis." },
+  { id: "barraca",  codigo: "BAR", ico: "⛺", nome: "Barraca", preco: 3,
+    desc: "Dorme protegido da chuva, atrás do coqueiro." },
+  { id: "fogueira", codigo: "FOG", ico: "🔥", nome: "Fogueira maior", preco: 3,
+    desc: "Fogo alto a noite toda, esquenta e dura mais." },
+  { id: "chapeu",   codigo: "CHA", ico: "👒", nome: "Chapéu de palha", preco: 1,
+    desc: "Estilo praiano por cima do capuz." },
+  { id: "oculos",   codigo: "OCU", ico: "🕶️", nome: "Óculos de sol", preco: 1,
+    desc: "Pose de quem já desistiu de ser resgatado." },
+  { id: "bandeira", codigo: "BAN", ico: "🏴‍☠️", nome: "Bandeira pirata", preco: 1,
+    desc: "Fincada no chão atrás da casinha, tremulando." }
+];
+const EM_BREVE = [
+  { codigo: "DES", ico: "🌴", nome: "Rede de descanso", preco: 4, desc: "Soneca da tarde entre os coqueiros." },
+  { codigo: "LAN", ico: "🏮", nome: "Lanterna de coco", preco: 3, desc: "Luzinha tremendo na beira da praia." },
+  { codigo: "CAR", ico: "🦀", nome: "Amigo caranguejo", preco: 2, desc: "Companhia é tudo." }
+];
+
+/* ---------- Estado salvo no aparelho ---------- */
+const CHAVE = "naufragoo-android-v1";
+let S = null;
+function estadoNovo() {
+  return {
+    cadastrado: false, nome: "", ilha: "", capuz: 0,
+    inicio: Date.now(), ultimoVisto: Date.now(),
+    moedas: 0, moedasGanhas: 0, presenteDado: false,
+    itens: [], codigosUsados: [],
+    fome: 82, sede: 78, energia: 85,
+    clima: true, som: true, introVista: false
+  };
+}
+function salvar() { try { localStorage.setItem(CHAVE, JSON.stringify(S)); } catch (e) {} }
+function carregar() {
+  try {
+    const bruto = localStorage.getItem(CHAVE);
+    S = bruto ? Object.assign(estadoNovo(), JSON.parse(bruto)) : estadoNovo();
+  } catch (e) { S = estadoNovo(); }
+}
+const temItem = id => S.itens.includes(id);
+function diaAtual() {
+  return Math.max(1, Math.floor((Date.now() - S.inicio) / 86400000) + 1);
+}
+/* Sorte do dia (determinística por data): -1 mau, 0 normal, +1 bom. */
+function sorteDoDia() {
+  const d = new Date(); let h = d.getFullYear() * 372 + (d.getMonth() + 1) * 31 + d.getDate();
+  h = (h * 2654435761) % 100;
+  return h < 25 ? -1 : (h > 74 ? 1 : 0);
+}
+/* Moedas por tempo real + desgaste das barrinhas enquanto esteve fora. */
+function acertarTempo() {
+  const agora = Date.now();
+  const ganhas = Math.floor((diaAtual() - 1) / 5);
+  if (ganhas > S.moedasGanhas) {
+    const novas = ganhas - S.moedasGanhas;
+    S.moedas += novas; S.moedasGanhas = ganhas;
+    setTimeout(() => dizer(novas > 1
+      ? "Sobrevivi! +" + novas + " GooCoin na conta."
+      : "Cinco dias na ilha: +1 GooCoin!", 5200), 1600);
+  }
+  const minutosFora = clamp((agora - S.ultimoVisto) / 60000, 0, 60 * 24);
+  if (S.cadastrado && minutosFora > 3) {
+    const desgaste = Math.min(38, minutosFora / 14) * (sorteDoDia() < 0 ? 1.35 : 1);
+    S.fome = clamp(S.fome - desgaste, 4, 100);
+    S.sede = clamp(S.sede - desgaste * 1.1, 4, 100);
+    const h = new Date().getHours();
+    S.energia = clamp(S.energia + (h >= 6 && h < 19 ? -desgaste * .5 : desgaste * .9), 6, 100);
+  }
+  S.ultimoVisto = agora; salvar();
+}
+
+/* ---------- Sons curtinhos (WebAudio, sem arquivo) ---------- */
+let audioCtx = null;
+function bip(freq, dur, vol, tipo) {
+  if (!S.som) return;
+  try {
+    audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+    const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+    o.type = tipo || "triangle"; o.frequency.value = freq;
+    g.gain.setValueAtTime(vol || .06, audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(.0001, audioCtx.currentTime + (dur || .18));
+    o.connect(g).connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + (dur || .18));
+  } catch (e) {}
+}
+const somToque = () => bip(660, .1, .04);
+const somMoeda = () => { bip(988, .12, .06); setTimeout(() => bip(1319, .22, .06), 90); };
+const somErro  = () => bip(196, .25, .06, "square");
+
+/* ---------- Fala do náufrago (balão em cima) ---------- */
+let falaTimer = null;
+function dizer(texto, ms) {
+  const f = $("fala"); f.textContent = texto; f.classList.add("mostra");
+  clearTimeout(falaTimer);
+  falaTimer = setTimeout(() => f.classList.remove("mostra"), ms || 4200);
+}
+
+/* ---------- HUD ---------- */
+function atualizarHud(pulsar) {
+  $("hud-dia").textContent = diaAtual();
+  $("hud-moedas").textContent = S.moedas;
+  $("hud-fome").textContent = Math.round(S.fome);
+  $("hud-sede").textContent = Math.round(S.sede);
+  $("hud-energia").textContent = Math.round(S.energia);
+  $("loja-saldo").textContent = S.moedas;
+  if (pulsar) {
+    const c = $("chip-moedas"); c.classList.remove("pulsa"); void c.offsetWidth;
+    c.classList.add("pulsa");
+  }
+}
+
+/* ---------- Painéis ---------- */
+function abrir(id) { $(id).classList.add("aberto"); }
+function fechar(id) { $(id).classList.remove("aberto"); }
+document.querySelectorAll("[data-fechar]").forEach(b =>
+  b.addEventListener("click", () => { somToque(); fechar(b.dataset.fechar); }));
+document.querySelectorAll(".veu").forEach(v =>
+  v.addEventListener("click", e => { if (e.target === v) fechar(v.id); }));
+
+/* ---------- Lojinha: comprar de verdade com GooCoin ---------- */
+function montarLoja() {
+  const caixa = $("loja-itens"); caixa.innerHTML = "";
+  ITENS.forEach(item => {
+    const div = document.createElement("div"); div.className = "item";
+    const tenho = temItem(item.id);
+    div.innerHTML =
+      '<div class="ico">' + item.ico + '</div>' +
+      '<div class="txt"><div class="nome">' + item.nome + '</div>' +
+      '<div class="desc">' + item.desc + '</div></div>' +
+      (tenho ? '<div class="tenho">✓ na ilha</div>'
+             : '<button class="comprar" type="button" ' +
+               (S.moedas < item.preco ? "disabled" : "") +
+               '>● ' + item.preco + '</button>');
+    if (!tenho) div.querySelector(".comprar").addEventListener("click", () => comprar(item));
+    caixa.appendChild(div);
+  });
+  EM_BREVE.forEach(item => {
+    const div = document.createElement("div"); div.className = "item"; div.style.opacity = ".72";
+    div.innerHTML =
+      '<div class="ico">' + item.ico + '</div>' +
+      '<div class="txt"><div class="nome">' + item.nome + '<span class="selo">EM BREVE</span></div>' +
+      '<div class="desc">' + item.desc + '</div></div>' +
+      '<button class="comprar" type="button" disabled>● ' + item.preco + '</button>';
+    caixa.appendChild(div);
+  });
+  $("loja-saldo").textContent = S.moedas;
+}
+function avisoLoja(texto, cor) {
+  const a = $("loja-aviso"); a.textContent = texto; a.style.color = cor || "#2c8a44";
+}
+function ganharItem(item, origem) {
+  if (!temItem(item.id)) S.itens.push(item.id);
+  salvar(); atualizarHud(true); montarLoja();
+  if (item.id === "bandeira") dizer("Bandeira pirata fincada atrás da casinha! 🏴‍☠️", 5000);
+  else if (item.id === "chapeu") dizer("Chapéu novo, pose de praia!", 4500);
+  else if (item.id === "oculos") dizer("Óculos de sol. Agora sim, estilo.", 4500);
+  else if (item.id === "barraca") dizer("Barraca montada! Dormir seco, que luxo.", 5000);
+  else if (item.id === "fogueira") dizer("Fogueirão bonito, a noite toda!", 5000);
+  else if (item.id === "machado") dizer("Machado na mão, coco que se cuide!", 4500);
+  else if (item.id === "rede") dizer("Rede nova, peixe que se cuide!", 4500);
+  if (origem === "compra") somMoeda();
+}
+function comprar(item) {
+  if (temItem(item.id)) { avisoLoja("Você já tem esse item na ilha."); return; }
+  if (S.moedas < item.preco) {
+    somErro();
+    avisoLoja("Faltam GooCoin: ganha 1 a cada 5 dias na ilha.", "#c42838");
+    return;
+  }
+  S.moedas -= item.preco; salvar(); atualizarHud(true);
+  ganharItem(item, "compra");
+  avisoLoja(item.nome + " comprado! Já está na ilha.");
+}
+/* Estrutura de monetização futura (adiantada, sem cobrar nada agora):
+   quando houver pagamento confirmado (Pix fora da Play Store ou compra
+   dentro do app), o servidor/loja chama creditarMoedas(qtd, origem).
+   Nesta versão de teste em família nenhum pagamento é feito. */
+function creditarMoedas(qtd, origem) {
+  S.moedas += qtd; salvar(); atualizarHud(true); montarLoja();
+  dizer("+" + qtd + " GooCoin na conta!", 5000); somMoeda();
+  return S.moedas;
+}
+window.NaufraGoo = { creditarMoedas }; /* gancho futuro, sem uso na tela */
+
+/* ---------- Resgate de código da loja do GitHub ---------- */
+function resgatar() {
+  const bruto = $("resgate-codigo").value.trim().toUpperCase().replace(/\s+/g, "");
+  const m = bruto.match(/^NG-?([A-Z]{3})-?([A-Z0-9]{4})$/);
+  if (!m) {
+    somErro();
+    avisoLoja("Código estranho: o formato é NG-ITEM-XXXX, tipo NG-BAN-7K2P.", "#c42838");
+    return;
+  }
+  const codigo = "NG-" + m[1] + "-" + m[2];
+  if (EM_BREVE.some(i => i.codigo === m[1])) {
+    avisoLoja("Esse item ainda não chegou na ilha. Guarda o código!", "#c4840a");
+    return;
+  }
+  const item = ITENS.find(i => i.codigo === m[1]);
+  if (!item) { somErro(); avisoLoja("Esse item não existe na lojinha.", "#c42838"); return; }
+  if (temItem(item.id)) {
+    avisoLoja("Você já tinha esse item! O código não foi gasto.");
+    ganharItem(item, "resgate");
+    return;
+  }
+  if (S.codigosUsados.includes(codigo)) {
+    somErro(); avisoLoja("Esse código já foi usado nesta ilha.", "#c42838"); return;
+  }
+  S.codigosUsados.push(codigo); salvar();
+  ganharItem(item, "resgate"); somMoeda();
+  avisoLoja("Resgatado: " + item.nome + " já está na ilha!");
+  $("resgate-codigo").value = "";
+}
+$("btn-resgatar").addEventListener("click", resgatar);
+
+/* ---------- Cores do capuz (cadastro e config) ---------- */
+function montarCores(caixaId, aoEscolher) {
+  const caixa = $(caixaId); caixa.innerHTML = "";
+  CAPUZES.forEach((c, i) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "cor-op" + (S.capuz === i ? " sel" : "");
+    b.style.background = "linear-gradient(180deg," + c.light + "," + c.dark + ")";
+    b.textContent = c.nome; b.setAttribute("aria-label", "Capuz " + c.nome);
+    b.addEventListener("click", () => {
+      S.capuz = i; salvar(); somToque();
+      caixa.querySelectorAll(".cor-op").forEach((e, j) => e.classList.toggle("sel", j === i));
+      if (aoEscolher) aoEscolher(i);
+    });
+    caixa.appendChild(b);
+  });
+}
+
+/* ---------- Cadastro com nome + presente de 5 GooCoin ---------- */
+function mostrarCadastro() {
+  document.body.classList.add("cadastrando");
+  $("cadastro").classList.add("aberto");
+  montarCores("cad-cores");
+  setTimeout(() => $("cad-nome").focus(), 450);
+}
+function concluirCadastro() {
+  const nome = $("cad-nome").value.trim();
+  if (!nome) {
+    somErro();
+    $("cad-aviso").textContent = "Põe um nome pro náufrago, vai. Ele merece.";
+    $("cad-nome").focus();
+    return;
+  }
+  S.nome = nome;
+  S.ilha = $("cad-ilha").value.trim();
+  S.cadastrado = true;
+  S.inicio = Date.now(); S.ultimoVisto = Date.now();
+  if (!S.presenteDado) { S.moedas += 5; S.presenteDado = true; }
+  salvar(); atualizarHud();
+  $("cadastro").classList.remove("aberto");
+  document.body.classList.remove("cadastrando");
+  mostrarPresente();
+}
+$("cad-comecar").addEventListener("click", concluirCadastro);
+$("cad-nome").addEventListener("keydown", e => { if (e.key === "Enter") concluirCadastro(); });
+
+function mostrarPresente() {
+  presenteAberto = true;
+  document.body.classList.remove("intro");
+  const p = $("presente");
+  $("presente-texto").textContent =
+    "Boas-vindas, " + S.nome + "! 5 GooCoin grátis pra começar na lojinha.";
+  p.classList.add("aberto"); somMoeda();
+  /* moedas voando da caixa até o contador do HUD */
+  const app = $("app").getBoundingClientRect();
+  const alvo = $("chip-moedas").getBoundingClientRect();
+  for (let i = 0; i < 5; i++) {
+    const m = document.createElement("div");
+    m.className = "moeda-voa"; m.textContent = "🪙";
+    m.style.left = (app.width / 2 - 17 + (i - 2) * 26) + "px";
+    m.style.top = (app.height / 2 - 40) + "px";
+    $("app").appendChild(m);
+    requestAnimationFrame(() => setTimeout(() => {
+      m.style.left = (alvo.left - app.left + alvo.width / 2 - 17) + "px";
+      m.style.top = (alvo.top - app.top + 2) + "px";
+      m.style.transform = "scale(.55) rotate(360deg)"; m.style.opacity = ".9";
+    }, 260 + i * 130));
+    setTimeout(() => m.remove(), 1700 + i * 130);
+  }
+  setTimeout(() => {
+    p.classList.remove("aberto"); presenteAberto = false; atualizarHud(true);
+    comecarIntro();
+  }, 2400);
+}
+
+/* ---------- Configurações ---------- */
+function abrirConfig() {
+  $("cfg-nome").value = S.nome; $("cfg-ilha").value = S.ilha;
+  $("cfg-clima").checked = S.clima; $("cfg-som").checked = S.som;
+  $("config-resumo").textContent =
+    "Dia " + diaAtual() + " na ilha · ● " + S.moedas + " GooCoin · " +
+    S.itens.length + " item(ns) comprado(s).";
+  montarCores("cfg-cores");
+  abrir("veu-config");
+}
+$("cfg-salvar").addEventListener("click", () => {
+  const nome = $("cfg-nome").value.trim();
+  if (nome) S.nome = nome;
+  S.ilha = $("cfg-ilha").value.trim();
+  S.clima = $("cfg-clima").checked; S.som = $("cfg-som").checked;
+  salvar(); somToque();
+  $("config-aviso").style.color = "#2c8a44";
+  $("config-aviso").textContent = "Salvo na ilha!";
+  buscarClima();
+  setTimeout(() => fechar("veu-config"), 650);
+});
+
+/* ---------- Instalar / compartilhar ---------- */
+let conviteInstalar = null;
+window.addEventListener("beforeinstallprompt", e => {
+  e.preventDefault(); conviteInstalar = e;
+  $("btn-instalar").style.display = "block";
+});
+$("btn-instalar").addEventListener("click", async () => {
+  if (!conviteInstalar) return;
+  conviteInstalar.prompt();
+  await conviteInstalar.userChoice;
+  conviteInstalar = null; $("btn-instalar").style.display = "none";
+});
+$("btn-compartilhar").addEventListener("click", async () => {
+  const dados = {
+    title: "NaufraGoo — a ilha do caveirinha",
+    text: "Olha esse joguinho: um caveirinha náufrago que pesca, bebe coco e espera o navio. " +
+          "Abre o link e adiciona à tela inicial pra virar aplicativo!",
+    url: location.href.split("#")[0]
+  };
+  try {
+    if (navigator.share) { await navigator.share(dados); return; }
+    throw 0;
+  } catch (e) {
+    try {
+      await navigator.clipboard.writeText(dados.url);
+      $("config-aviso").style.color = "#2c8a44";
+      $("config-aviso").textContent = "Link copiado! Cola no WhatsApp da família.";
+    } catch (e2) {
+      $("config-aviso").style.color = "#c4840a";
+      $("config-aviso").textContent = "Copia o endereço da barra do navegador e manda pra família.";
+    }
+  }
+});
+</script>
+<script>
+"use strict";
+/* ================= Cena viva em camadas (canvas) =================
+   Clima das primeiras imagens: pôr do sol roxo/laranja, navio no
+   horizonte, lojinha/casinha de madeira, noite de lua cheia e rede.
+   Tudo desenhado e animado por código, nada colado numa imagem só. */
+const cv = $("cena"), ctx = cv.getContext("2d");
+const W = 720, H = 1280;
+let chovendo = false, climaTexto = "";
+async function buscarClima() {
+  if (!S.clima) { chovendo = false; return; }
+  try {
+    const r = await fetch("https://api.open-meteo.com/v1/forecast?latitude=-25.817" +
+      "&longitude=-48.533&current=precipitation,weather_code&timezone=America%2FSao_Paulo");
+    const j = await r.json();
+    chovendo = (j.current.precipitation || 0) > 0.1 ||
+               [51,53,55,61,63,65,80,81,82,95,96,99].includes(j.current.weather_code);
+    climaTexto = chovendo ? "chovendo em Matinhos" : "";
+  } catch (e) { chovendo = false; }
+}
+
+/* Paletas por hora: [topo, meio, horizonte, mar claro, mar escuro, areia] */
+const PALETAS = {
+  dia:   ["#2a6ad4","#5ebef5","#bfeaff","#2fb3d8","#1273a8","#f6d68c"],
+  tarde: ["#3a2a8a","#b84a8a","#ff9a4a","#e86a7a","#2a4a9a","#f2c078"],
+  noite: ["#0a0a38","#1c1458","#3a2a7a","#2a3a9a","#101c58","#c8a878"]
+};
+function paletaAgora() {
+  const h = new Date().getHours() + new Date().getMinutes() / 60;
+  if (h >= 6.5 && h < 16.5) return { p: PALETAS.dia, fase: "dia", sol: (h - 6.5) / 10 };
+  if (h >= 16.5 && h < 19.5) return { p: PALETAS.tarde, fase: "tarde", sol: (h - 16.5) / 3 };
+  return { p: PALETAS.noite, fase: "noite", sol: 0 };
+}
+const ehNoite = () => paletaAgora().fase === "noite";
+
+/* Estado da animação/ações */
+let acao = "ocioso", acaoAte = 0, acaoInicio = 0, resultado = null;
+let fogueiraAte = 0, acordadoAte = 0;
+let introInicio = 0, introAtiva = false, presenteAberto = false;
+const agora = () => performance.now();
+
+function comecarAcao(nome, durMs) {
+  acao = nome; acaoInicio = agora(); acaoAte = agora() + durMs;
+  document.querySelectorAll(".acao").forEach(b => b.disabled = true);
+}
+function terminarAcao() {
+  document.querySelectorAll(".acao").forEach(b => b.disabled = false);
+  const feita = acao; acao = "ocioso";
+  if (feita === "pescando") resolverPesca();
+  else if (feita === "coco") resolverCoco();
+  else if (feita === "fogo") resolverFogo();
+  atualizarHud(); salvar();
+}
+function acaoPescar() {
+  if (acao !== "ocioso") return;
+  somToque(); comecarAcao("pescando", 5200);
+  dizer("Shhh... o peixe está pensando.", 3000);
+}
+function resolverPesca() {
+  const sorte = sorteDoDia(), rede = temItem("rede");
+  const chance = .55 + (rede ? .25 : 0) + sorte * .12;
+  if (Math.random() < chance) {
+    resultado = { tipo: "peixe", ate: agora() + 2600 };
+    S.fome = clamp(S.fome + (rede ? 34 : 24), 0, 100);
+    dizer(rede ? "Rede cheia! Jantar garantido." : "Peguei um peixe! Jantar garantido.", 4600);
+    bip(784, .15, .06); setTimeout(() => bip(1047, .2, .06), 120);
+  } else if (Math.random() < .4) {
+    resultado = { tipo: "bota", ate: agora() + 2600 };
+    dizer("Uma bota?! De novo não...", 4600); somErro();
+  } else {
+    dizer("Nada. O peixe ganhou hoje.", 4200);
+  }
+}
+function acaoCoco() {
+  if (acao !== "ocioso") return;
+  somToque(); comecarAcao("coco", 3600);
+  dizer("Sacode, coqueiro, sacode...", 2600);
+}
+function resolverCoco() {
+  if (Math.random() < .22 && !temItem("machado")) {
+    resultado = { tipo: "coco-cabeca", ate: agora() + 2200 };
+    S.energia = clamp(S.energia - 4, 0, 100);
+    dizer("Ai! Caiu na minha cabeça...", 4200); bip(220, .2, .07, "square");
+  } else {
+    resultado = { tipo: "coco", ate: agora() + 2400 };
+    S.sede = clamp(S.sede + 30, 0, 100); S.fome = clamp(S.fome + 6, 0, 100);
+    dizer("Água de coco geladinha!", 4400); bip(880, .15, .05);
+  }
+}
+function acaoFogo() {
+  if (acao !== "ocioso") return;
+  somToque(); comecarAcao("fogo", 3000);
+  dizer(chovendo && !temItem("fogueira") ? "Com essa chuva? Vou tentar..." : "Assopra, assopra...", 2600);
+}
+function resolverFogo() {
+  if (chovendo && !temItem("fogueira")) {
+    dizer("A chuva apagou tudo...", 4400); somErro(); return;
+  }
+  fogueiraAte = agora() + (temItem("fogueira") ? 20 : 8) * 60000;
+  S.energia = clamp(S.energia + (temItem("fogueira") ? 18 : 10), 0, 100);
+  dizer(temItem("fogueira") ? "Fogueirão bonito, a noite toda!" : "Foguinho aceso. Que aconchego.", 4600);
+  bip(523, .18, .05); setTimeout(() => bip(659, .18, .05), 140);
+}
+$("btn-pescar").addEventListener("click", acaoPescar);
+$("btn-coco").addEventListener("click", acaoCoco);
+$("btn-fogo").addEventListener("click", acaoFogo);
+$("btn-loja").addEventListener("click", () => { somToque(); montarLoja(); abrir("veu-loja"); });
+$("btn-config").addEventListener("click", () => { somToque(); abrirConfig(); });
+$("pular").addEventListener("click", () => terminarIntro());
+
+/* Vida própria: ele se vira sozinho, dias bons e maus sem controle. */
+const FALAS = {
+  dia: ["Um dia de cada vez nesta ilha.", "Será que o navio vem hoje?",
+        "Capuz no lugar, moral também.", "A ilha é pequena, mas é minha."],
+  tarde: ["Pôr do sol bonito, hein?", "O navio passou longe de novo...",
+          "Hora de acender a fogueira."],
+  noite: ["Boa noite, ilha.", "Estrela cadente! Pedi um navio."],
+  mau: ["Hoje o dia está osso. Literalmente.", "Nada dá certo hoje, né?"],
+  bom: ["Hoje é meu dia! Sinto nos ossos.", "Maré boa, barriga cheia!"],
+  fome: ["Minha barriga está roncando... quer dizer, as costelas.",
+         "Um peixinho caía bem agora."],
+  sede: ["Garganta seca... cadê um coco?", "Água de coco, por favor."],
+  chuva: ["Chuva de Matinhos chegou na ilha!", "Banho de chuva grátis!"]
+};
+let proximaFala = 0, proximaAutonomia = 0;
+function vidaPropria(t) {
+  if (!S.cadastrado || introAtiva || presenteAberto) return;
+  if (acao !== "ocioso" && t > acaoAte) terminarAcao();
+  if (t < proximaAutonomia) return;
+  proximaAutonomia = t + 9000 + Math.random() * 9000;
+  if (acao !== "ocioso") return;
+  if (ehNoite() && t > acordadoAte) return; /* dormindo, quieto */
+  if (S.fome < 38 && Math.random() < .75) return acaoPescar();
+  if (S.sede < 38 && Math.random() < .75) return acaoCoco();
+  if (S.energia < 34 && t > fogueiraAte && Math.random() < .6) return acaoFogo();
+  if (t > proximaFala && Math.random() < .65) {
+    proximaFala = t + 26000;
+    const fase = paletaAgora().fase, sorte = sorteDoDia();
+    let lista = FALAS[fase];
+    if (chovendo) lista = FALAS.chuva;
+    else if (S.fome < 30) lista = FALAS.fome;
+    else if (S.sede < 30) lista = FALAS.sede;
+    else if (sorte < 0 && Math.random() < .5) lista = FALAS.mau;
+    else if (sorte > 0 && Math.random() < .5) lista = FALAS.bom;
+    dizer(lista[Math.floor(Math.random() * lista.length)], 4600);
+  }
+}
+/* Toque na ilha: ele acorda/acena. */
+cv.addEventListener("pointerdown", () => {
+  if (!S.cadastrado || introAtiva) return;
+  acordadoAte = agora() + 45000;
+  if (acao === "ocioso") {
+    dizer(ehNoite() ? "Hã? Quem é? Ah, é você." :
+          "Oi! Dia " + diaAtual() + " na ilha e contando.", 3600);
+    bip(740, .1, .04);
+  }
+});
+
+/* ---------- Desenho ---------- */
+function grad(y0, y1, cores) {
+  const g = ctx.createLinearGradient(0, y0, 0, y1);
+  cores.forEach((c, i) => g.addColorStop(i / (cores.length - 1), c));
+  return g;
+}
+function elipse(x, y, rx, ry, cor) {
+  ctx.fillStyle = cor; ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0, 0, 7); ctx.fill();
+}
+function linha(x1, y1, x2, y2, w, cor) {
+  ctx.strokeStyle = cor; ctx.lineWidth = w; ctx.lineCap = "round";
+  ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+}
+const nuvens = Array.from({length: 6}, (_, i) => ({
+  x: (i * 173) % 860 - 80, y: 70 + (i * 83) % 430, s: .7 + (i % 3) * .35, v: 4 + i * 1.6
+}));
+const estrelas = Array.from({length: 110}, (_, i) => ({
+  x: (i * 137.5) % W, y: (i * 89.3) % 520, r: .8 + (i % 3) * .7, f: i * 1.7
+}));
+const vagalumes = Array.from({length: 14}, (_, i) => ({ f: i * 2.39 }));
+const gotas = Array.from({length: 90}, (_, i) => ({
+  x: (i * 79.7) % W, y: (i * 131.3) % H, v: 620 + (i % 5) * 90
+}));
+
+function desenharCeu(t, pal) {
+  ctx.fillStyle = grad(0, 600, [pal.p[0], pal.p[1], pal.p[2]]);
+  ctx.fillRect(0, 0, W, 600);
+  if (pal.fase === "noite") {
+    estrelas.forEach(e => {
+      ctx.globalAlpha = .45 + .55 * Math.abs(Math.sin(t / 900 + e.f));
+      elipse(e.x, e.y, e.r, e.r, "#fff8e0");
+    });
+    ctx.globalAlpha = 1;
+    /* lua cheia com halo */
+    const lx = 560, ly = 190;
+    elipse(lx, ly, 92, 92, "rgba(220,210,255,.16)");
+    elipse(lx, ly, 66, 66, "#efe8ff");
+    elipse(lx - 20, ly - 12, 13, 13, "#d8ccf2"); elipse(lx + 18, ly + 20, 10, 10, "#d8ccf2");
+    elipse(lx + 26, ly - 24, 8, 8, "#e2d8f8");
+  } else {
+    /* sol andando pelo céu; no fim da tarde, grandão no horizonte */
+    const sx = pal.fase === "tarde" ? 250 : 120 + pal.sol * 480;
+    const sy = pal.fase === "tarde" ? 520 - (1 - pal.sol) * 130
+                                     : 430 - Math.sin(pal.sol * Math.PI) * 300;
+    const sr = pal.fase === "tarde" ? 86 : 52;
+    elipse(sx, sy, sr * 1.9, sr * 1.9, "rgba(255,210,90,.20)");
+    elipse(sx, sy, sr, sr, pal.fase === "tarde" ? "#ffb03a" : "#ffe05c");
+    elipse(sx, sy, sr * .82, sr * .82, pal.fase === "tarde" ? "#ffcf5e" : "#fff0a0");
+  }
+  /* nuvens andando */
+  const corNuvem = pal.fase === "noite" ? "rgba(70,55,140,.75)"
+                 : pal.fase === "tarde" ? "rgba(255,150,140,.85)" : "rgba(255,255,255,.92)";
+  nuvens.forEach(n => {
+    const x = ((n.x + t / 1000 * n.v) % 900) - 120;
+    ctx.fillStyle = corNuvem;
+    [[0,0,58,24],[-38,8,40,18],[40,8,44,19],[4,-16,40,20]].forEach(o => {
+      ctx.beginPath();
+      ctx.ellipse(x + o[0] * n.s, n.y + o[1] * n.s, o[2] * n.s, o[3] * n.s, 0, 0, 7);
+      ctx.fill();
+    });
+  });
+  /* gaivotas */
+  if (pal.fase !== "noite") {
+    ctx.strokeStyle = "rgba(40,25,70,.8)"; ctx.lineWidth = 3.4; ctx.lineCap = "round";
+    for (let i = 0; i < 3; i++) {
+      const bx = ((t / 42 + i * 300) % 920) - 100, by = 215 + i * 62 + Math.sin(t / 500 + i) * 9;
+      const asa = Math.sin(t / 160 + i * 2) * 9;
+      ctx.beginPath();
+      ctx.moveTo(bx - 20, by + asa); ctx.quadraticCurveTo(bx - 7, by - 8, bx, by);
+      ctx.quadraticCurveTo(bx + 7, by - 8, bx + 20, by + asa); ctx.stroke();
+    }
+  }
+}
+function desenharNavio(t, pal) {
+  /* navio passando no horizonte, ida e volta devagar */
+  const ciclo = (t / 1000 % 150) / 150;
+  const x = -140 + ciclo * 1000, y = 548 + Math.sin(t / 800) * 3;
+  const cor = pal.fase === "noite" ? "#141038" : "rgba(58,32,84,.88)";
+  ctx.fillStyle = cor;
+  ctx.beginPath();
+  ctx.moveTo(x - 62, y); ctx.lineTo(x + 62, y); ctx.lineTo(x + 42, y + 20); ctx.lineTo(x - 42, y + 20);
+  ctx.closePath(); ctx.fill();
+  linha(x - 22, y, x - 22, y - 78, 5, cor); linha(x + 26, y, x + 26, y - 62, 5, cor);
+  ctx.beginPath(); /* velas */
+  ctx.moveTo(x - 18, y - 76); ctx.lineTo(x + 14, y - 66); ctx.lineTo(x - 18, y - 34); ctx.closePath();
+  ctx.moveTo(x + 30, y - 60); ctx.lineTo(x + 54, y - 52); ctx.lineTo(x + 30, y - 26); ctx.closePath();
+  ctx.fillStyle = pal.fase === "noite" ? "#241a58" : "rgba(255,240,220,.92)"; ctx.fill();
+  ctx.fillStyle = cor;
+  ctx.beginPath(); ctx.moveTo(x - 22, y - 78); ctx.lineTo(x - 2, y - 72); ctx.lineTo(x - 22, y - 65); ctx.fill();
+}
+function desenharMar(t, pal) {
+  ctx.fillStyle = grad(560, 1280, [pal.p[3], pal.p[4], pal.p[4]]);
+  ctx.fillRect(0, 560, W, 720);
+  /* brilho do sol/lua na água */
+  const bx = pal.fase === "noite" ? 560 : pal.fase === "tarde" ? 250 : 120 + pal.sol * 480;
+  for (let i = 0; i < 26; i++) {
+    const y = 585 + i * 17, larg = 26 + i * 7;
+    const desvio = Math.sin(t / 420 + i * 1.9) * (8 + i);
+    ctx.globalAlpha = .34 - i * .009;
+    ctx.fillStyle = pal.fase === "dia" ? "#dff8ff" : "#ffcf7a";
+    ctx.fillRect(bx - larg / 2 + desvio, y, larg, 4);
+  }
+  ctx.globalAlpha = 1;
+  /* ondinhas andando */
+  ctx.strokeStyle = "rgba(230,250,255,.5)"; ctx.lineWidth = 3; ctx.lineCap = "round";
+  for (let fila = 0; fila < 7; fila++) {
+    const y = 620 + fila * 78;
+    for (let i = 0; i < 5; i++) {
+      const x = ((i * 190 + fila * 70 + t / (16 + fila * 3)) % 860) - 80;
+      ctx.beginPath(); ctx.arc(x, y + Math.sin(t / 600 + i + fila) * 3, 17, Math.PI * 1.08, Math.PI * 1.92); ctx.stroke();
+    }
+  }
+}
+function desenharIlha(t, pal) {
+  /* areia */
+  elipse(405, 1055, 420, 235, pal.p[5]);
+  elipse(405, 1035, 372, 198, pal.fase === "noite" ? "#dcbc8c" : "#fce4a8");
+  elipse(300, 1090, 150, 52, "rgba(224,184,104,.5)");
+  /* espuma da beira, respirando */
+  ctx.strokeStyle = "rgba(240,253,255,.85)"; ctx.lineWidth = 6;
+  ctx.beginPath();
+  ctx.ellipse(405, 1055, 416 + Math.sin(t / 900) * 7, 231 + Math.sin(t / 900) * 4, 0, Math.PI * .12, Math.PI * .88);
+  ctx.stroke();
+  /* pedrinhas, estrela-do-mar, matinho */
+  elipse(150, 1120, 26, 15, "#9a8ab8"); elipse(620, 1145, 32, 18, "#8a7aa8");
+  elipse(520, 1185, 20, 12, "#a898c8");
+  ctx.fillStyle = "#f58a6e";
+  ctx.save(); ctx.translate(215, 1175); ctx.rotate(.4);
+  for (let i = 0; i < 5; i++) { ctx.rotate(Math.PI * 2 / 5); elipse(0, -15, 7, 16, "#f58a6e"); }
+  elipse(0, 0, 9, 9, "#ffab8e"); ctx.restore();
+  ctx.strokeStyle = "#2c8a44"; ctx.lineWidth = 4; ctx.lineCap = "round";
+  [[120,1035],[660,1010],[565,1120],[255,1210]].forEach((p, i) => {
+    for (let j = -1; j <= 1; j++) {
+      ctx.beginPath(); ctx.moveTo(p[0] + j * 8, p[1]);
+      ctx.quadraticCurveTo(p[0] + j * 12 + Math.sin(t / 700 + i + j) * 3, p[1] - 18, p[0] + j * 16, p[1] - 30);
+      ctx.stroke();
+    }
+  });
+  /* plaquinha com o nome da ilha */
+  ctx.save(); ctx.translate(168, 992); ctx.rotate(-.06);
+  linha(0, 0, 0, 58, 9, "#6e4822");
+  ctx.fillStyle = "#96683a"; ctx.strokeStyle = "#6e4822"; ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.roundRect(-72, -52, 144, 56, 10); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = "#fff6e0"; ctx.textAlign = "center";
+  ctx.font = "bold 15px 'Trebuchet MS', sans-serif";
+  ctx.fillText("ilha de", 0, -30);
+  const nomeIlha = (S.ilha || S.nome || "Dingoo").slice(0, 16);
+  let fonte = 20;
+  ctx.font = "bold " + fonte + "px 'Trebuchet MS', sans-serif";
+  while (ctx.measureText(nomeIlha).width > 128 && fonte > 12) {
+    fonte -= 1; ctx.font = "bold " + fonte + "px 'Trebuchet MS', sans-serif";
+  }
+  ctx.fillText(nomeIlha, 0, -6);
+  ctx.restore();
+}
+function desenharCoqueiro(t, x, baseY, escala, inclinacao) {
+  const balanco = Math.sin(t / 1100 + x) * .022;
+  ctx.save(); ctx.translate(x, baseY); ctx.scale(escala, escala); ctx.rotate(balanco);
+  ctx.strokeStyle = "#120822"; ctx.lineWidth = 26; ctx.lineCap = "round";
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(inclinacao * 40, -190, inclinacao * 105, -330); ctx.stroke();
+  ctx.strokeStyle = "#8c6036"; ctx.lineWidth = 19;
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(inclinacao * 40, -190, inclinacao * 105, -330); ctx.stroke();
+  ctx.strokeStyle = "rgba(90,58,30,.8)"; ctx.lineWidth = 4;
+  for (let i = 1; i < 7; i++) {
+    const yy = -i * 46, xx = inclinacao * (i * i * 2.1);
+    ctx.beginPath(); ctx.moveTo(xx - 10, yy); ctx.lineTo(xx + 10, yy - 6); ctx.stroke();
+  }
+  const tx = inclinacao * 105, ty = -330;
+  const folhas = [[-150,-38],[-105,-92],[-30,-118],[55,-112],[128,-70],[152,-6],[95,34]];
+  folhas.forEach((f, i) => {
+    const mexe = Math.sin(t / 620 + i * 1.4 + x) * 7;
+    ctx.strokeStyle = "#14532a"; ctx.lineWidth = 17;
+    ctx.beginPath(); ctx.moveTo(tx, ty);
+    ctx.quadraticCurveTo(tx + f[0] * .55, ty + f[1] - 26 + mexe, tx + f[0], ty + f[1] + 34 + mexe); ctx.stroke();
+    ctx.strokeStyle = i % 2 ? "#2cb054" : "#37c464"; ctx.lineWidth = 11;
+    ctx.beginPath(); ctx.moveTo(tx, ty);
+    ctx.quadraticCurveTo(tx + f[0] * .55, ty + f[1] - 26 + mexe, tx + f[0], ty + f[1] + 34 + mexe); ctx.stroke();
+  });
+  elipse(tx - 17, ty + 20, 15, 15, "#785028"); elipse(tx + 15, ty + 24, 15, 15, "#8a6036");
+  elipse(tx - 1, ty + 34, 13, 13, "#6e4822");
+  ctx.restore();
+  return { topoX: x + inclinacao * 105 * escala, topoY: baseY - 330 * escala };
+}
+function desenharCasinha(t) {
+  const x = 520, y = 905;
+  /* bandeira pirata fincada ATRÁS da casinha, tremulando */
+  if (temItem("bandeira")) {
+    const mx = x - 26, topo = y - 268;
+    linha(mx, y + 6, mx, topo, 8, "#5a3a1c");
+    elipse(mx, topo - 6, 8, 8, "#ffc828");
+    const onda = Math.sin(t / 190) * 9, onda2 = Math.sin(t / 190 + 1.2) * 12;
+    ctx.fillStyle = "#1c1c26"; ctx.strokeStyle = "#0a0a14"; ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(mx, topo);
+    ctx.quadraticCurveTo(mx + 52, topo + 6 + onda, mx + 104, topo + 16 + onda2);
+    ctx.quadraticCurveTo(mx + 52, topo + 40 + onda, mx, topo + 52);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+    /* caveirinha da bandeira */
+    const cxb = mx + 50, cyb = topo + 26 + onda * .7;
+    elipse(cxb, cyb, 15, 14, "#faf6ea");
+    elipse(cxb - 6, cyb - 1, 4.4, 5.4, "#14141e"); elipse(cxb + 6, cyb - 1, 4.4, 5.4, "#14141e");
+    linha(cxb - 13, cyb + 15, cxb + 13, cyb + 8, 4.4, "#faf6ea");
+    linha(cxb - 13, cyb + 8, cxb + 13, cyb + 15, 4.4, "#faf6ea");
+  }
+  /* casinha de madeira com telhado de palha */
+  ctx.fillStyle = "#8a5a30"; ctx.strokeStyle = "#4a2c12"; ctx.lineWidth = 5;
+  ctx.beginPath(); ctx.roundRect(x, y - 150, 172, 150, 8); ctx.fill(); ctx.stroke();
+  ctx.strokeStyle = "rgba(74,44,18,.65)"; ctx.lineWidth = 4;
+  for (let i = 1; i < 5; i++) linha(x + 6, y - 150 + i * 30, x + 166, y - 150 + i * 30, 4, "rgba(74,44,18,.65)");
+  ctx.fillStyle = "#4a2c12";
+  ctx.beginPath(); ctx.roundRect(x + 58, y - 104, 58, 104, 26); ctx.fill();
+  elipse(x + 104, y - 52, 5, 5, "#ffc828");
+  /* janelinha acesa à noite */
+  const noite = ehNoite();
+  ctx.fillStyle = noite ? "#ffd76e" : "#bfeaff";
+  ctx.strokeStyle = "#4a2c12"; ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.roundRect(x + 16, y - 126, 34, 34, 6); ctx.fill(); ctx.stroke();
+  linha(x + 33, y - 126, x + 33, y - 92, 3.4, "#4a2c12");
+  linha(x + 16, y - 109, x + 50, y - 109, 3.4, "#4a2c12");
+  if (noite) elipse(x + 33, y - 109, 52, 52, "rgba(255,205,90,.18)");
+  /* telhado */
+  ctx.fillStyle = "#c4840a"; ctx.strokeStyle = "#7a5206"; ctx.lineWidth = 5;
+  ctx.beginPath();
+  ctx.moveTo(x - 26, y - 146); ctx.lineTo(x + 86, y - 238); ctx.lineTo(x + 198, y - 146);
+  ctx.quadraticCurveTo(x + 86, y - 118, x - 26, y - 146); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.strokeStyle = "rgba(122,82,6,.75)"; ctx.lineWidth = 4;
+  for (let i = 0; i < 6; i++) {
+    const px = x - 6 + i * 36;
+    ctx.beginPath(); ctx.moveTo(px, y - 150 - Math.abs(i - 2.5) * -14);
+    ctx.lineTo(px + 12, y - 128); ctx.stroke();
+  }
+  /* barraca comprada, do outro lado */
+  if (temItem("barraca")) {
+    const bx = 392, by = 952;
+    ctx.fillStyle = "#7030b0"; ctx.strokeStyle = "#42186e"; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.moveTo(bx - 74, by); ctx.lineTo(bx, by - 118); ctx.lineTo(bx + 74, by);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "#241040";
+    ctx.beginPath(); ctx.moveTo(bx - 26, by); ctx.lineTo(bx, by - 74); ctx.lineTo(bx + 26, by);
+    ctx.closePath(); ctx.fill();
+    linha(bx, by - 118, bx, by - 138, 5, "#4a2c12");
+    elipse(bx, by - 142, 6, 6, "#e83040");
+  }
+  /* machado fincado no tronco, se tiver */
+  if (temItem("machado")) {
+    elipse(468, 1018, 34, 20, "#8a6036"); elipse(468, 1008, 30, 15, "#c89a62");
+    ctx.save(); ctx.translate(468, 1004); ctx.rotate(.7);
+    linha(0, 0, 0, -62, 9, "#96683a");
+    ctx.fillStyle = "#c8d2dc"; ctx.strokeStyle = "#5a6a78"; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(0, -62); ctx.lineTo(34, -52); ctx.lineTo(34, -26); ctx.lineTo(0, -34);
+    ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.restore();
+  }
+}
+function desenharFogueira(t, x, y, acesa, grande) {
+  const esc = grande ? 1.45 : 1;
+  ctx.save(); ctx.translate(x, y); ctx.scale(esc, esc);
+  for (let i = 0; i < 7; i++) {
+    const a = i / 7 * Math.PI * 2;
+    elipse(Math.cos(a) * 44, Math.sin(a) * 15 + 8, 15, 11, i % 2 ? "#8a8aa8" : "#a8a8c0");
+  }
+  linha(-34, 8, 30, -8, 13, "#6e4822"); linha(34, 8, -30, -8, 13, "#7a5228");
+  linha(-26, 14, 26, 14, 12, "#5a3a1c");
+  if (acesa) {
+    const trem = Math.sin(t / 90) * 5 + Math.sin(t / 47) * 3;
+    elipse(0, -26, 62, 62, "rgba(255,160,50,.20)");
+    const chama = (larg, alt, cor, desvio) => {
+      ctx.fillStyle = cor; ctx.beginPath();
+      ctx.moveTo(-larg, 2);
+      ctx.quadraticCurveTo(-larg * .7, -alt * .55, desvio + trem * .6, -alt);
+      ctx.quadraticCurveTo(larg * .7, -alt * .55, larg, 2);
+      ctx.quadraticCurveTo(0, 12, -larg, 2); ctx.fill();
+    };
+    chama(34, 92 + trem, "#f06414", 0);
+    chama(24, 68 + trem * .8, "#f59a1c", 2);
+    chama(14, 44 + trem * .6, "#ffd76e", -2);
+    for (let i = 0; i < 7; i++) {
+      const fase = (t / 900 + i / 7) % 1;
+      ctx.globalAlpha = 1 - fase;
+      elipse(Math.sin(i * 7 + t / 300) * 22 * fase, -40 - fase * 95, 3.4, 3.4, "#ffb03a");
+    }
+    ctx.globalAlpha = 1;
+  }
+  ctx.restore();
+}
+</script>
+<script>
+"use strict";
+/* ---------- O caveirinha de capuz, articulado ---------- */
+function desenharCaveirinha(t, x, y, esc, pose) {
+  const cap = CAPUZES[S.capuz];
+  const respirando = Math.sin(t / 640) * 3;
+  const emburrado = (S.fome < 22 || S.sede < 22 || sorteDoDia() < 0) && pose === "ocioso";
+  ctx.save(); ctx.translate(x, y + respirando * .4); ctx.scale(esc, esc);
+  /* sombra */
+  elipse(0, 6, 62, 13, "rgba(60,35,10,.28)");
+  const sentado = pose === "pescando";
+  const corpoY = sentado ? -82 : -118;
+  /* capa/capuz do corpo, balançando */
+  const capaOnda = Math.sin(t / 520) * 5;
+  ctx.fillStyle = cap.dark; ctx.strokeStyle = "#120822"; ctx.lineWidth = 5;
+  ctx.beginPath();
+  ctx.moveTo(-46, corpoY + 34);
+  ctx.quadraticCurveTo(-58, corpoY + 110, -52 + capaOnda, 2);
+  ctx.lineTo(-26, -14); ctx.lineTo(-4, 2); ctx.lineTo(20, -14); ctx.lineTo(46 + capaOnda, 2);
+  ctx.quadraticCurveTo(56, corpoY + 104, 46, corpoY + 34);
+  ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = cap.main;
+  ctx.beginPath();
+  ctx.moveTo(-46, corpoY + 34); ctx.quadraticCurveTo(0, corpoY + 16, 46, corpoY + 34);
+  ctx.quadraticCurveTo(40, corpoY + 96, 30, -8); ctx.lineTo(8, corpoY + 60);
+  ctx.lineTo(-16, -8); ctx.quadraticCurveTo(-40, corpoY + 92, -46, corpoY + 34);
+  ctx.closePath(); ctx.fill();
+  /* costelas */
+  elipse(0, corpoY + 66, 24, 36, "#1a0a30");
+  ctx.strokeStyle = "#faf6ea"; ctx.lineWidth = 6; ctx.lineCap = "round";
+  [-16, 0, 16].forEach(dy => {
+    ctx.beginPath(); ctx.moveTo(-17, corpoY + 52 + dy);
+    ctx.quadraticCurveTo(0, corpoY + 62 + dy, 17, corpoY + 52 + dy); ctx.stroke();
+  });
+  linha(0, corpoY + 34, 0, corpoY + 96, 6, "#faf6ea");
+  /* broche de abóbora */
+  elipse(-34, corpoY + 40, 12, 10.5, "#f58a1c");
+  ctx.strokeStyle = "#120822"; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.ellipse(-34, corpoY + 40, 12, 10.5, 0, 0, 7); ctx.stroke();
+  linha(-34, corpoY + 30, -34, corpoY + 22, 5, "#468c32");
+  /* perninhas */
+  ctx.strokeStyle = "#120822"; ctx.lineWidth = 15;
+  if (sentado) {
+    linha(-16, -22, -52, -6, 15, "#120822"); linha(16, -22, 52, -6, 15, "#120822");
+    linha(-16, -22, -52, -6, 9, "#faf6ea"); linha(16, -22, 52, -6, 9, "#faf6ea");
+  } else {
+    const passo = pose === "ocioso" ? Math.sin(t / 480) * 4 : 0;
+    linha(-15, -34, -20 + passo, -4, 15, "#120822"); linha(15, -34, 20 - passo, -4, 15, "#120822");
+    linha(-15, -34, -20 + passo, -4, 9, "#faf6ea"); linha(15, -34, 20 - passo, -4, 9, "#faf6ea");
+    elipse(-22 + passo, -2, 13, 7, "#faf6ea"); elipse(22 - passo, -2, 13, 7, "#faf6ea");
+  }
+  /* braços gesticulando conforme a pose */
+  let maoE, maoD;
+  const onda = Math.sin(t / 300) * 10;
+  if (pose === "pescando")      { maoE = [-58, corpoY + 66]; maoD = [-34, corpoY + 88]; }
+  else if (pose === "coco")     { maoE = [-52, corpoY - 6 + onda]; maoD = [52, corpoY - 6 - onda]; }
+  else if (pose === "fogo")     { maoE = [-40, corpoY + 96]; maoD = [40, corpoY + 96]; }
+  else if (emburrado)           { maoE = [30, corpoY + 62]; maoD = [-30, corpoY + 62]; }
+  else if (pose === "acenando") { maoE = [-52, corpoY + 78]; maoD = [66, corpoY - 34 + onda]; }
+  else { maoE = [-60, corpoY + 72 + Math.sin(t / 700) * 7];
+         maoD = [60, corpoY + 66 + Math.cos(t / 760) * 7]; }
+  [[-42, corpoY + 42, maoE], [42, corpoY + 42, maoD]].forEach(b => {
+    linha(b[0], b[1], b[2][0], b[2][1], 16, "#120822");
+    linha(b[0], b[1], b[2][0], b[2][1], 9.5, "#faf6ea");
+    elipse(b[2][0], b[2][1], 10, 10, "#faf6ea");
+  });
+  /* cabeça: capuz + caveirinha */
+  const cabY = corpoY - 34 + respirando * .5;
+  ctx.fillStyle = cap.main; ctx.strokeStyle = "#120822"; ctx.lineWidth = 5;
+  ctx.beginPath();
+  ctx.moveTo(-52, cabY + 46);
+  ctx.quadraticCurveTo(-62, cabY - 44, -14, cabY - 66);
+  ctx.quadraticCurveTo(34, cabY - 82, 52, cabY - 34);
+  ctx.lineTo(76, cabY - 18); ctx.lineTo(52, cabY - 4);
+  ctx.quadraticCurveTo(58, cabY + 34, 46, cabY + 46);
+  ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = cap.dark;
+  ctx.beginPath();
+  ctx.moveTo(-52, cabY + 46); ctx.quadraticCurveTo(-62, cabY - 44, -14, cabY - 66);
+  ctx.quadraticCurveTo(-34, cabY - 10, -28, cabY + 46); ctx.closePath(); ctx.fill();
+  elipse(2, cabY - 2, 40, 44, "#1a0a30");
+  elipse(2, cabY, 33, 37, "#faf6ea");
+  ctx.strokeStyle = "#120822"; ctx.lineWidth = 3.4;
+  ctx.beginPath(); ctx.ellipse(2, cabY, 33, 37, 0, 0, 7); ctx.stroke();
+  /* olhos brilhando (piscam; emburrado aperta) */
+  const pisca = (t % 3400) > 3260;
+  [-13, 17].forEach(dx => {
+    elipse(2 + dx, cabY - 4, 9.5, pisca ? 2 : 12, "#080414");
+    if (!pisca) {
+      elipse(2 + dx, cabY - 2, 4.6, 4.6, "#a848ff");
+      elipse(2 + dx - 2, cabY - 6, 1.8, 1.8, "#fff");
+    }
+  });
+  if (emburrado) {
+    linha(-22, cabY - 22, -4, cabY - 15, 5, "#120822");
+    linha(26, cabY - 22, 8, cabY - 15, 5, "#120822");
+  }
+  ctx.fillStyle = "#080414";
+  ctx.beginPath(); ctx.moveTo(-2, cabY + 12); ctx.lineTo(6, cabY + 12); ctx.lineTo(2, cabY + 3); ctx.fill();
+  /* boca: sorri, emburra ou abre pescando */
+  ctx.strokeStyle = "#120822"; ctx.lineWidth = 4;
+  ctx.beginPath();
+  if (emburrado) ctx.arc(2, cabY + 30, 13, Math.PI * 1.15, Math.PI * 1.85);
+  else if (pose === "pescando" && resultado) ctx.arc(2, cabY + 20, 9, 0, 7);
+  else ctx.arc(2, cabY + 13, 15, Math.PI * .18, Math.PI * .82);
+  ctx.stroke();
+  ctx.strokeStyle = "#cac0b2"; ctx.lineWidth = 2.4;
+  [-9, -3, 3, 9].forEach(dx => linha(2 + dx, cabY + 24, 2 + dx, cabY + 30, 2.4, "#cac0b2"));
+  /* acessórios vestidos */
+  if (temItem("oculos")) {
+    ctx.fillStyle = "#14141e";
+    ctx.beginPath(); ctx.roundRect(-26, cabY - 16, 27, 20, 7); ctx.fill();
+    ctx.beginPath(); ctx.roundRect(6, cabY - 16, 27, 20, 7); ctx.fill();
+    linha(-1, cabY - 10, 6, cabY - 10, 5, "#14141e");
+    ctx.fillStyle = "rgba(140,220,255,.55)";
+    ctx.beginPath(); ctx.roundRect(-22, cabY - 13, 10, 6, 3); ctx.fill();
+    ctx.beginPath(); ctx.roundRect(10, cabY - 13, 10, 6, 3); ctx.fill();
+  }
+  if (temItem("chapeu")) {
+    ctx.save(); ctx.translate(0, cabY - 52); ctx.rotate(-.07);
+    elipse(0, 0, 66, 15, "#e8c86a");
+    ctx.strokeStyle = "#b89434"; ctx.lineWidth = 3.4;
+    ctx.beginPath(); ctx.ellipse(0, 0, 66, 15, 0, 0, 7); ctx.stroke();
+    ctx.fillStyle = "#f2d888";
+    ctx.beginPath(); ctx.ellipse(0, -8, 36, 26, 0, Math.PI, 0); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "#c42838"; ctx.fillRect(-36, -13, 72, 9);
+    ctx.restore();
+  }
+  ctx.restore();
+  return { maoE: [x + maoE[0] * esc, y + maoE[1] * esc] };
+}
+function desenharRedeDormir(t) {
+  /* rede entre dois coqueiros, ele dormindo com Zzz */
+  const x1 = 96, y1 = 880, x2 = 470, y2 = 856;
+  const balanco = Math.sin(t / 1400) * 7;
+  ctx.strokeStyle = "#7030b0"; ctx.lineWidth = 7; ctx.lineCap = "round";
+  for (let i = 0; i < 4; i++) {
+    ctx.beginPath(); ctx.moveTo(x1, y1 + i * 7);
+    ctx.quadraticCurveTo((x1 + x2) / 2, y1 + 128 + i * 9 + balanco, x2, y2 + i * 7); ctx.stroke();
+  }
+  linha(x1, y1, x1 - 14, y1 - 26, 5, "#96683a"); linha(x2, y2, x2 + 16, y2 - 30, 5, "#96683a");
+  const cap = CAPUZES[S.capuz];
+  const cx = 268, cy = 936 + balanco;
+  ctx.fillStyle = cap.main; ctx.strokeStyle = "#120822"; ctx.lineWidth = 5;
+  ctx.beginPath(); ctx.ellipse(cx + 66, cy + 22, 128, 40, -.1, 0, 7); ctx.fill(); ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(cx - 58, cy + 26); ctx.quadraticCurveTo(cx - 66, cy - 52, cx - 12, cy - 66);
+  ctx.quadraticCurveTo(cx + 42, cy - 74, cx + 52, cy - 22); ctx.lineTo(cx + 74, cy - 8);
+  ctx.lineTo(cx + 48, cy + 6); ctx.quadraticCurveTo(cx, cy + 34, cx - 58, cy + 26);
+  ctx.closePath(); ctx.fill(); ctx.stroke();
+  elipse(cx - 2, cy - 22, 37, 40, "#1a0a30");
+  elipse(cx - 2, cy - 20, 30, 34, "#faf6ea");
+  ctx.strokeStyle = "#120822"; ctx.lineWidth = 3.4;
+  ctx.beginPath(); ctx.ellipse(cx - 2, cy - 20, 30, 34, 0, 0, 7); ctx.stroke();
+  [-13, 13].forEach(dx => {
+    ctx.strokeStyle = "#120822"; ctx.lineWidth = 4.4;
+    ctx.beginPath(); ctx.arc(cx - 2 + dx, cy - 26, 8, Math.PI * .12, Math.PI * .88); ctx.stroke();
+  });
+  ctx.fillStyle = "#080414";
+  ctx.beginPath(); ctx.moveTo(cx - 6, cy - 6); ctx.lineTo(cx + 2, cy - 6); ctx.lineTo(cx - 2, cy - 14); ctx.fill();
+  ctx.strokeStyle = "#120822"; ctx.lineWidth = 3.6;
+  ctx.beginPath(); ctx.arc(cx - 2, cy + 2, 11, Math.PI * .2, Math.PI * .8); ctx.stroke();
+  ctx.fillStyle = "#cdbcf5"; ctx.font = "bold 30px 'Trebuchet MS', sans-serif"; ctx.textAlign = "left";
+  for (let i = 0; i < 3; i++) {
+    const fase = (t / 1600 + i / 3) % 1;
+    ctx.globalAlpha = 1 - fase;
+    ctx.font = "bold " + (22 + fase * 22) + "px 'Trebuchet MS', sans-serif";
+    ctx.fillText("Z", cx + 44 + fase * 34, cy - 58 - fase * 66);
+  }
+  ctx.globalAlpha = 1;
+}
+function desenharPesca(t, mao) {
+  const pontaX = 88, pontaY = 742 + Math.sin(t / 700) * 6;
+  linha(mao[0], mao[1], pontaX, pontaY, 7, "#96683a");
+  linha(mao[0] + 8, mao[1] + 16, pontaX, pontaY, 4, "#7a5228");
+  const boiaX = 56, boiaY = 936 + Math.sin(t / 520) * 6;
+  const fisgou = resultado && agora() < resultado.ate;
+  linha(pontaX, pontaY, boiaX, fisgou ? boiaY - 120 : boiaY, 2.4, "rgba(255,255,255,.85)");
+  if (fisgou) {
+    const pulo = Math.sin((1 - (resultado.ate - agora()) / 2600) * Math.PI);
+    const px = boiaX + pulo * 66, py = boiaY - 40 - pulo * 130;
+    if (resultado.tipo === "peixe") {
+      ctx.save(); ctx.translate(px, py); ctx.rotate(-.7 + pulo * 1.2);
+      elipse(0, 0, 34, 17, "#3a9ad8");
+      ctx.fillStyle = "#2a7ab8";
+      ctx.beginPath(); ctx.moveTo(28, 0); ctx.lineTo(52, -18); ctx.lineTo(52, 18); ctx.closePath(); ctx.fill();
+      elipse(-18, -4, 4.6, 4.6, "#0a2438");
+      ctx.strokeStyle = "#1c5a8a"; ctx.lineWidth = 3.4;
+      ctx.beginPath(); ctx.arc(-4, 0, 12, -1.1, 1.1); ctx.stroke();
+      ctx.restore();
+    } else {
+      ctx.save(); ctx.translate(px, py); ctx.rotate(pulo * 2.4);
+      ctx.fillStyle = "#5a4632"; ctx.strokeStyle = "#33261a"; ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.moveTo(-13, -34); ctx.lineTo(13, -34); ctx.lineTo(13, 8); ctx.lineTo(38, 18);
+      ctx.lineTo(38, 34); ctx.lineTo(-13, 34); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.restore();
+    }
+    for (let i = 0; i < 8; i++) {
+      const a = i / 8 * Math.PI * 2 + t / 200;
+      elipse(boiaX + Math.cos(a) * 26, boiaY + Math.sin(a) * 8, 4, 4, "rgba(230,250,255,.9)");
+    }
+  } else {
+    elipse(boiaX, boiaY, 11, 11, "#e83040"); elipse(boiaX, boiaY - 5, 11, 6, "#fff");
+    ctx.strokeStyle = "rgba(230,250,255,.7)"; ctx.lineWidth = 3;
+    [24, 42].forEach((r, i) => {
+      ctx.globalAlpha = .7 - i * .25;
+      ctx.beginPath(); ctx.ellipse(boiaX, boiaY + 6, r + Math.sin(t / 480 + i) * 5, (r + 4) * .34, 0, 0, 7); ctx.stroke();
+    });
+    ctx.globalAlpha = 1;
+  }
+}
+function desenharChuva(t) {
+  ctx.strokeStyle = "rgba(190,225,255,.62)"; ctx.lineWidth = 3; ctx.lineCap = "round";
+  gotas.forEach(g => {
+    const y = (g.y + t / 1000 * g.v) % (H + 60) - 30;
+    linha(g.x + y * .06, y, g.x + y * .06 - 7, y + 26, 3, "rgba(190,225,255,.62)");
+  });
+  ctx.fillStyle = "rgba(30,30,70,.20)"; ctx.fillRect(0, 0, W, H);
+}
+function ajustarCanvas() {
+  const app = $("app");
+  const altura = Math.round(720 * app.clientHeight / Math.max(1, app.clientWidth));
+  cv.height = clamp(altura, 1020, 1750);
+}
+window.addEventListener("resize", ajustarCanvas);
+function desenharCena(t) {
+  const pal = paletaAgora();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = pal.p[0]; ctx.fillRect(0, 0, W, cv.height);
+  ctx.translate(0, cv.height - H); /* cena ancorada embaixo, céu estica */
+  desenharCeu(t, pal);
+  desenharNavio(t, pal);
+  desenharMar(t, pal);
+  desenharIlha(t, pal);
+  desenharCoqueiro(t, 92, 1010, .92, .55);
+  const dormindo = ehNoite() && agora() > acordadoAte && acao === "ocioso" && !introAtiva;
+  desenharCasinha(t);
+  desenharCoqueiro(t, 648, 1002, 1.12, -.5);
+  const fogAcesa = agora() < fogueiraAte || (ehNoite() && !chovendo);
+  desenharFogueira(t, 452, 1086, fogAcesa, temItem("fogueira"));
+  if (introAtiva) {
+    /* a intro desenha o náufrago no barquinho/na praia */
+  } else if (dormindo) {
+    desenharRedeDormir(t);
+  } else {
+    let pose = acao === "ocioso" ? "ocioso" : acao;
+    if (pose === "ocioso" && (t % 17000) < 2600) pose = "acenando";
+    const pescando = pose === "pescando" || (resultado && agora() < resultado.ate);
+    const cx = pescando ? 332 : 300, cy = pescando ? 966 : 1006;
+    const desenho = desenharCaveirinha(t, cx, cy, 1.06, pescando ? "pescando" : pose);
+    if (pescando) desenharPesca(t, desenho.maoE);
+    if (pose === "coco" || (resultado && resultado.tipo.startsWith("coco") && agora() < resultado.ate)) {
+      const fase = resultado && agora() < resultado.ate ? 1
+                 : clamp((agora() - acaoInicio) / 3600, 0, 1);
+      const queda = Math.min(1, fase * 1.7);
+      const cocoX = 150 + queda * 128, cocoY = 660 + queda * queda * 240;
+      if (resultado && resultado.tipo === "coco-cabeca") {
+        elipse(300, 742, 21, 21, "#785028");
+        ctx.fillStyle = "#ffc828"; ctx.font = "bold 30px 'Trebuchet MS', sans-serif";
+        ctx.textAlign = "center"; ctx.fillText("✦ ✦", 300, 700 + Math.sin(t / 160) * 5);
+      } else {
+        elipse(cocoX, cocoY, 20, 20, "#785028");
+        elipse(cocoX - 6, cocoY - 6, 6, 6, "#9a7444");
+      }
+    }
+  }
+  if (pal.fase === "noite") {
+    vagalumes.forEach(v => {
+      const x = 90 + ((v.f * 97) % 540) + Math.sin(t / 900 + v.f) * 34;
+      const y = 760 + ((v.f * 61) % 300) + Math.cos(t / 760 + v.f * 2) * 24;
+      ctx.globalAlpha = .25 + .75 * Math.abs(Math.sin(t / 620 + v.f));
+      elipse(x, y, 4.4, 4.4, "#ffe98a");
+      elipse(x, y, 11, 11, "rgba(255,233,138,.18)");
+    });
+    ctx.globalAlpha = 1;
+  }
+  if (chovendo) desenharChuva(t);
+  if (introAtiva) desenharIntro(t);
+}
+
+/* ---------- Intro: barquinho → pedra → água → praia ---------- */
+function comecarIntro() {
+  introAtiva = true; introInicio = agora();
+  document.body.classList.add("intro");
+}
+function terminarIntro() {
+  if (!introAtiva) return;
+  introAtiva = false; S.introVista = true; salvar();
+  document.body.classList.remove("intro");
+  dizer("Dia " + diaAtual() + " na ilha. Eu me viro!", 4200);
+}
+function desenharIntro(t) {
+  const s = (t - introInicio) / 1000;
+  if (s > 7.4) { terminarIntro(); return; }
+  ctx.fillStyle = "rgba(16,8,44,.30)"; ctx.fillRect(0, -520, W, H + 520);
+  const barco = (x, y, rot, velas) => {
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+    ctx.fillStyle = "#96683a"; ctx.strokeStyle = "#4a2c12"; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.moveTo(-86, 0); ctx.lineTo(86, 0); ctx.lineTo(56, 42); ctx.lineTo(-56, 42);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+    linha(0, 0, 0, -118, 8, "#6e4822");
+    if (velas) {
+      ctx.fillStyle = "#fff6e0"; ctx.strokeStyle = "#c8b898"; ctx.lineWidth = 3.4;
+      ctx.beginPath(); ctx.moveTo(6, -114); ctx.lineTo(66, -66); ctx.lineTo(6, -18); ctx.closePath();
+      ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(-6, -104); ctx.lineTo(-48, -62); ctx.lineTo(-6, -20); ctx.closePath();
+      ctx.fill(); ctx.stroke();
+    }
+    ctx.restore();
+  };
+  const legenda = texto => {
+    ctx.fillStyle = "rgba(16,10,38,.86)";
+    ctx.beginPath(); ctx.roundRect(110, 1092, 500, 58, 18); ctx.fill();
+    ctx.fillStyle = "#fff6e0"; ctx.font = "bold 27px 'Trebuchet MS', sans-serif";
+    ctx.textAlign = "center"; ctx.fillText(texto, 360, 1130);
+  };
+  if (s < 2.1) {           /* navegando */
+    const x = 36 + (s / 2.1) * 274;
+    barco(x, 700 + Math.sin(t / 420) * 8, Math.sin(t / 520) * .045, true);
+    desenharCaveirinha(t, x + 6, 706, .72, "acenando");
+    legenda("Lá vou eu, mar adentro...");
+  } else if (s < 3.1) {    /* bate na pedra */
+    const k = (s - 2.1);
+    elipse(452, 742, 74, 52, "#6a6a8c"); elipse(428, 716, 46, 36, "#8a8ab0");
+    barco(310 + k * 60, 700 + k * 16, k * .5, k < .35);
+    desenharCaveirinha(t, 316 + k * 130, 706 - Math.sin(k * Math.PI) * 120, .72, "coco");
+    for (let i = 0; i < 12; i++) {
+      const a = i / 12 * Math.PI * 2;
+      elipse(452 + Math.cos(a) * (30 + k * 90), 716 + Math.sin(a) * (16 + k * 46), 6, 6, "rgba(230,250,255,.92)");
+    }
+    legenda(k < .4 ? "Uma pedra?! NÃO!" : "TCHIBUM!");
+  } else if (s < 4.7) {    /* boiando */
+    const k = (s - 3.1) / 1.6;
+    barco(452, 736 + k * 26, .62, false);
+    elipse(452, 742, 74, 52, "#6a6a8c");
+    const x = 380 + k * 130, y = 806 + Math.sin(t / 460) * 8;
+    ctx.save(); ctx.translate(x, y); ctx.rotate(Math.sin(t / 620) * .12);
+    elipse(0, 16, 58, 15, "rgba(230,250,255,.5)");
+    ctx.restore();
+    desenharCaveirinha(t, x, y + 34, .78, "coco");
+    legenda("Socorro... quer dizer, que vista bonita.");
+  } else if (s < 6.1) {    /* acorda na praia */
+    const k = (s - 4.7) / 1.4;
+    ctx.save(); ctx.translate(300, 1006); ctx.rotate((1 - k) * -1.25);
+    ctx.translate(-300, -1006);
+    desenharCaveirinha(t, 300, 1006, 1.06, "ocioso");
+    ctx.restore();
+    if (k > .55) {
+      ctx.fillStyle = "#ffc828"; ctx.font = "bold 34px 'Trebuchet MS', sans-serif";
+      ctx.textAlign = "center"; ctx.fillText("✦ ✦ ✦", 300, 760);
+    }
+    legenda("Onde eu estou? Uma ilha!");
+  } else {                 /* título, HUD e ícones sobem */
+    const k = clamp((s - 6.1) / 1.1, 0, 1);
+    ctx.globalAlpha = k;
+    ctx.fillStyle = "#ffc828"; ctx.font = "bold 84px 'Trebuchet MS', sans-serif";
+    ctx.textAlign = "center";
+    ctx.shadowColor = "#42186e"; ctx.shadowOffsetX = 5; ctx.shadowOffsetY = 5;
+    ctx.fillText("NAUFRAGOO", 360, 330 - (1 - k) * 60);
+    ctx.shadowOffsetX = 0; ctx.shadowOffsetY = 0;
+    ctx.fillStyle = "#fff6e0"; ctx.font = "bold 27px 'Trebuchet MS', sans-serif";
+    ctx.fillText("dia 1 na ilha — ele não morre: já é caveirinha", 360, 382 - (1 - k) * 60);
+    ctx.globalAlpha = 1;
+    if (k > .45) document.body.classList.remove("intro");
+  }
+}
+
+/* ---------- Relógio do jogo ---------- */
+let ultimoQuadro = 0, ultimoHud = 0;
+function quadro(t) {
+  requestAnimationFrame(quadro);
+  if (t - ultimoQuadro < 33) return; /* ~30fps, suave e leve */
+  ultimoQuadro = t;
+  vidaPropria(t);
+  desenharCena(t);
+  if (t - ultimoHud > 20000) { /* desgaste lento enquanto aberto */
+    ultimoHud = t;
+    if (S.cadastrado && !ehNoite()) {
+      S.fome = clamp(S.fome - .5, 4, 100); S.sede = clamp(S.sede - .6, 4, 100);
+      S.energia = clamp(S.energia - .35, 6, 100);
+    } else if (S.cadastrado) {
+      S.energia = clamp(S.energia + 1.4, 6, 100);
+    }
+    S.ultimoVisto = Date.now(); salvar(); atualizarHud();
+  }
+}
+
+/* ---------- Abertura ---------- */
+carregar();
+ajustarCanvas();
+acertarTempo();
+atualizarHud();
+montarLoja();
+buscarClima();
+setInterval(buscarClima, 15 * 60000);
+requestAnimationFrame(quadro);
+if (!S.cadastrado) {
+  document.body.classList.add("intro");
+  mostrarCadastro();
+} else {
+  comecarIntro();
+  const sorte = sorteDoDia();
+  setTimeout(() => {
+    if (chovendo) dizer("Chuva de Matinhos chegou na ilha!", 4800);
+    else if (sorte > 0) dizer("Hoje é dia bom na ilha, sinto nos ossos!", 4800);
+    else if (sorte < 0) dizer("Dia mau hoje... mas eu me viro.", 4800);
+  }, 8000);
+}
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
+</script>
+</body>
+</html>
