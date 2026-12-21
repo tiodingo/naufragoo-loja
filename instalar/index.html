@@ -23,10 +23,11 @@ button.cta[disabled]{opacity:.45;cursor:not-allowed;box-shadow:none}
 .progress{height:12px;background:#dbe7f0;border-radius:99px;overflow:hidden;margin:16px 0 8px}
 .progress i{display:block;height:100%;width:0;background:#2e9e57;transition:width .3s}
 .log{background:#0b1c2c;color:#c9f7d4;border-radius:12px;padding:14px;min-height:92px;max-height:240px;overflow:auto;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.6}
-pre{background:#0b1c2c;color:#e8f6ff;border-radius:10px;padding:12px;overflow:auto;font-size:13px}
-.dupla{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+pre{background:#0b1c2c;color:#e8f6ff;border-radius:10px;padding:12px;overflow:auto;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;max-width:100%}
+.dupla{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.dupla>div{min-width:0}
 .dupla h3{margin:6px 0}
-@media(max-width:560px){.dupla{grid-template-columns:1fr}}
+@media(max-width:560px){.dupla{grid-template-columns:minmax(0,1fr)}}
 a{color:#0b4f7c;font-weight:700}
 .voltar{display:inline-block;margin-top:8px}
 </style>
