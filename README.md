@@ -122,12 +122,18 @@ conforme a ilha ganha vida.
 - **88%** — loja no ar com a mesma capa da página local do CYD.
 - **92%** — link da loja na página local do CYD e resgate do código
   funcionando nela (item liberado, código usado uma vez só).
-- **95%** — **status atual:** NaufraGoo também no celular: app web
-  instalável em https://tiodingo.github.io/naufragoo-loja/app/ , com
-  cadastro com nome, 5 GooCoin grátis de boas-vindas e compra de itens
-  com as moedas do jogo. Falta deixar o náufrago vivendo vários dias
-  seguidos para conferir a virada de dia e a moeda dos 5 dias, e entrar
-  mais cenas da ilha.
+- **95%** — NaufraGoo também no celular: app web instalável em
+  https://tiodingo.github.io/naufragoo-loja/app/ , com cadastro com nome,
+  5 GooCoin grátis de boas-vindas e compra de itens com as moedas do jogo.
+- **98%** — **status atual:** app **v2, Tamagotchi moderno** no navegador e
+  no APK, andando juntos: ele pede fome/sede/cansaço/atenção, conversa,
+  emburra de costas, dorme na cabana por dentro (cama que melhora na
+  lojinha), caminha até onde tocar na areia, tempo acelerado, navio com
+  sinal de fumaça, pescaria variada (bota, lula, arraia, peixe esqueleto,
+  estrela, tubarão), dezenas de atividades sem repetir, expressões com
+  28 falinhas na voz clonada do Rodrigo, chuva, tempestade com raios e
+  neblina de manhã em dia ruim. Falta o teste em família de vários dias
+  para conferir a virada de dia e a moeda dos 5 dias.
 
 ## Links
 
