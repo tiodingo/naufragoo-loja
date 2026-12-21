@@ -110,14 +110,15 @@ conforme a ilha ganha vida.
   na lojinha do jogo conferidas.
 - **78%** — fala do náufrago movida para cima, embaixo da barra superior, e
   página local aberta e inspecionada pelo Rodrigo.
-- **85%** — **status atual:** loja subida para o GitHub com documentação.
-  Falta publicar no GitHub Pages, ligar o código de resgate ao jogo e deixar
-  o náufrago vivendo vários dias seguidos para conferir a virada de dia e a
-  moeda dos 5 dias.
+- **85%** — loja subida para o GitHub com documentação e publicada no
+  GitHub Pages.
+- **88%** — **status atual:** loja no ar com a mesma capa da página local
+  do CYD. Falta ligar o código de resgate ao jogo e deixar o náufrago
+  vivendo vários dias seguidos para conferir a virada de dia e a moeda
+  dos 5 dias.
 
 ## Links
 
-- Loja (esta página): link do GitHub Pages entra aqui quando a publicação
-  estiver no ar.
+- Loja (esta página): https://tiodingo.github.io/naufragoo-loja/
 - Repositório: https://github.com/tiodingo/naufragoo-loja
 - Blog: www.dingoblog.com

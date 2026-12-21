@@ -20,36 +20,56 @@
   }
   .pixel{font-family:"Courier New",ui-monospace,monospace; letter-spacing:.5px;}
 
-  /* ---------- topo / ilha ---------- */
+  /* ---------- capa: mesma da página local do CYD ---------- */
   header.ceu{
     position:relative; overflow:hidden; text-align:center;
-    background:linear-gradient(var(--ceu) 0%, var(--ceu2) 78%, var(--mar) 78.2%, var(--mar2) 100%);
-    padding:28px 16px 0;
+    background:linear-gradient(#5ebef5 0%, #8fd8fa 72%, #1c96cd 100%);
+    padding:34px 12px 26px;
+    font-family:"Courier New",ui-monospace,monospace;
   }
-  .sol{
-    position:absolute; top:18px; right:8%; width:64px; height:64px; border-radius:50%;
-    background:radial-gradient(circle at 40% 40%, #fff3b0, var(--ouro));
-    box-shadow:0 0 34px 10px rgba(245,185,33,.55);
-  }
+  .sol{position:absolute; top:22px; right:26px; width:64px; height:64px; border-radius:50%;
+       background:#ffe05c; border:4px solid #f0b428; box-shadow:0 0 0 10px rgba(255,224,92,.35);}
   .nuvem{position:absolute; background:#fff; border-radius:999px; opacity:.92;}
   .nuvem::before,.nuvem::after{content:""; position:absolute; background:#fff; border-radius:50%;}
-  .n1{top:34px; left:6%; width:92px; height:26px;}
-  .n1::before{width:42px; height:42px; top:-20px; left:12px;}
-  .n1::after{width:30px; height:30px; top:-13px; left:48px;}
-  .n2{top:86px; right:22%; width:66px; height:19px; opacity:.75;}
-  .n2::before{width:30px; height:30px; top:-15px; left:9px;}
-  .n2::after{width:22px; height:22px; top:-10px; left:34px;}
-  h1{
-    position:relative; z-index:2; font-size:clamp(2.2rem,9vw,4rem); line-height:1.05;
-    color:#fff; text-shadow:3px 3px 0 var(--roxo2), 6px 6px 0 rgba(0,0,0,.18);
+  .n1{top:44px; left:6%; width:110px; height:30px;}
+  .n1::before{width:52px; height:52px; left:14px; top:-26px;}
+  .n1::after{width:38px; height:38px; right:12px; top:-18px;}
+  .n2{top:110px; right:16%; width:84px; height:24px;}
+  .n2::before{width:40px; height:40px; left:10px; top:-20px;}
+  .n2::after{width:30px; height:30px; right:10px; top:-14px;}
+  header.ceu h1{position:relative; z-index:2; margin:0; font-size:clamp(34px,9vw,54px);
+       letter-spacing:2px; color:#ffc828;
+       text-shadow:3px 3px 0 #42186e, 6px 6px 0 rgba(18,8,34,.35);}
+  .subtitulo{position:relative; z-index:2; margin:6px auto 0; max-width:640px; font-weight:bold;
+       color:#2a1450; text-shadow:1px 1px 0 rgba(255,255,255,.7);}
+  .ilha{position:relative; margin:26px auto 0; max-width:520px; height:210px;}
+  .areia{position:absolute; left:4%; right:4%; bottom:0; height:96px;
+         background:#f6d68c; border:4px solid #e0b868; border-radius:50%;}
+  .areia::after{content:""; position:absolute; inset:14px 34px; border-radius:50%; background:#fce4a8;}
+  .palmeira{position:absolute; left:6%; bottom:52px; width:130px; z-index:2;}
+  .caveirinha{position:absolute; left:50%; bottom:34px; transform:translateX(-38%); width:150px; z-index:3;}
+  .placa{position:absolute; right:7%; bottom:58px; z-index:3; transform:rotate(-4deg);
+         background:#96683a; color:#fff6e0; border:4px solid #6e4822; border-radius:8px;
+         padding:8px 12px; font-weight:bold; box-shadow:3px 3px 0 rgba(18,8,34,.35);
+         max-width:180px; text-align:center;}
+  .placa small{display:block; font-weight:normal; font-size:11px; opacity:.85;}
+  .onda{position:absolute; left:0; right:0; height:14px; z-index:1; opacity:.8;
+        background:repeating-radial-gradient(circle at 14px -4px, transparent 12px, #dff8ff 13px, #dff8ff 15px, transparent 16px);
+        background-size:56px 14px;}
+  .o1{bottom:6px;} .o2{bottom:-16px; opacity:.5;}
+  .botao-vitrine{
+    position:relative; z-index:2; display:inline-block; margin-top:30px; padding:14px 34px;
+    font-size:18px; font-weight:bold; text-decoration:none; color:#fff6e0;
+    background:#c4840a; border:4px solid #7a5206; border-radius:12px; box-shadow:0 5px 0 #7a5206;}
+  .botao-vitrine:active{transform:translateY(3px); box-shadow:0 2px 0 #7a5206;}
+  @media (max-width:480px){
+    .sol{width:44px; height:44px; top:14px; right:14px;}
+    .n1{width:76px; height:22px;} .n2{display:none;}
+    .ilha{height:176px;}
+    .palmeira{width:96px; bottom:44px;}
+    .caveirinha{width:112px; bottom:28px;}
+    .placa{bottom:46px; padding:6px 8px; font-size:14px;}
   }
-  h1 .goo{color:var(--ouro);}
-  .slogan{
-    position:relative; z-index:2; margin:8px auto 4px; max-width:560px;
-    font-weight:600; color:#14425c; font-size:clamp(.98rem,3.6vw,1.15rem);
-  }
-  .ilha{position:relative; z-index:2; display:block; margin:6px auto 0; width:min(560px,96vw); height:auto;}
-  .ondas{display:block; width:100%; height:26px; margin-top:-4px;}
 
   /* ---------- barra do saldo ---------- */
   .saldo-barra{
@@ -139,11 +159,11 @@
   }
   footer a{color:#fff;}
   .toast{
-    position:fixed; left:50%; bottom:22px; transform:translate(-50%,140%); z-index:30;
+    position:fixed; left:50%; bottom:22px; transform:translate(-50%,140%); visibility:hidden; z-index:30;
     background:#2b2118; color:#fff; padding:13px 20px; border-radius:12px;
     box-shadow:0 8px 24px rgba(0,0,0,.35); transition:transform .3s; max-width:92vw; text-align:center;
   }
-  .toast.mostrar{transform:translate(-50%,0);}
+  .toast.mostrar{transform:translate(-50%,0); visibility:visible;}
 </style>
 </head>
 <body>
@@ -152,57 +172,66 @@
   <div class="sol" aria-hidden="true"></div>
   <div class="nuvem n1" aria-hidden="true"></div>
   <div class="nuvem n2" aria-hidden="true"></div>
-  <h1 class="pixel">Naufra<span class="goo">Goo</span></h1>
-  <p class="slogan">🏝️ A loja da ilha do caveirinha de capuz roxo — jogo de sobrevivência para o ESP32 CYD, no estilo Johnny Castaway, todinho em português.</p>
+  <h1>NAUFRAGOO</h1>
+  <p class="subtitulo">a ilha do caveirinha de capuz — ele pesca, bebe coco e espera o navio</p>
 
-  <!-- Ilha desenhada em SVG: areia, coqueiro e o náufrago -->
-  <svg class="ilha" viewBox="0 0 560 210" role="img" aria-label="Ilha de areia com coqueiro e o náufrago caveirinha de capuz roxo">
-    <!-- areia -->
-    <ellipse cx="280" cy="188" rx="255" ry="34" fill="#f7e3a1"/>
-    <ellipse cx="280" cy="180" rx="215" ry="28" fill="#eed488"/>
-    <!-- coqueiro -->
-    <path d="M150 178 Q138 110 168 62" stroke="#8a5a2b" stroke-width="13" fill="none" stroke-linecap="round"/>
-    <g stroke="#2e9e5b" stroke-width="9" fill="none" stroke-linecap="round">
-      <path d="M168 62 Q120 30 84 44"/>
-      <path d="M168 62 Q140 18 104 16"/>
-      <path d="M168 62 Q182 14 222 12"/>
-      <path d="M168 62 Q214 34 248 52"/>
-      <path d="M168 62 Q196 66 224 92"/>
-    </g>
-    <circle cx="158" cy="70" r="9" fill="#6e451f"/>
-    <circle cx="178" cy="72" r="9" fill="#6e451f"/>
-    <!-- fogueira -->
-    <g>
-      <path d="M404 182 L438 166 M438 182 L404 166" stroke="#6e451f" stroke-width="7" stroke-linecap="round"/>
-      <path d="M421 168 Q404 146 414 128 Q420 140 424 132 Q436 148 428 168 Z" fill="#f07f13"/>
-      <path d="M421 166 Q412 152 419 140 Q428 152 426 166 Z" fill="#f5b921"/>
-    </g>
-    <!-- náufrago: caveirinha de capuz roxo -->
-    <g>
-      <path d="M280 176 L272 128 Q272 108 292 106 Q312 108 312 128 L304 176 Z" fill="#7b2fbf"/>
-      <path d="M292 106 Q268 96 270 72 Q272 46 292 44 Q312 46 314 72 Q316 96 292 106 Z" fill="#5a1f94"/>
-      <ellipse cx="292" cy="76" rx="17" ry="19" fill="#fffdf4"/>
-      <circle cx="285" cy="74" r="4.5" fill="#2b2118"/>
-      <circle cx="299" cy="74" r="4.5" fill="#2b2118"/>
-      <path d="M292 80 L289 87 L295 87 Z" fill="#2b2118"/>
-      <path d="M284 93 L300 93 M287 90 L287 96 M292 90 L292 96 M297 90 L297 96" stroke="#2b2118" stroke-width="2"/>
-      <path d="M274 132 Q252 142 246 158" stroke="#7b2fbf" stroke-width="9" fill="none" stroke-linecap="round"/>
-      <path d="M310 132 Q330 120 344 124" stroke="#7b2fbf" stroke-width="9" fill="none" stroke-linecap="round"/>
-      <circle cx="246" cy="160" r="5" fill="#fffdf4"/>
-      <circle cx="346" cy="124" r="5" fill="#fffdf4"/>
-    </g>
-    <!-- caranguejo -->
-    <g fill="#d64541">
-      <ellipse cx="470" cy="186" rx="14" ry="9"/>
-      <circle cx="452" cy="178" r="7"/>
-      <circle cx="488" cy="178" r="7"/>
-    </g>
-    <circle cx="465" cy="178" r="2.4" fill="#2b2118"/>
-    <circle cx="475" cy="178" r="2.4" fill="#2b2118"/>
-  </svg>
-  <svg class="ondas" viewBox="0 0 1200 26" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 14 Q75 2 150 14 T300 14 T450 14 T600 14 T750 14 T900 14 T1050 14 T1200 14 V26 H0 Z" fill="#0e7ba3"/>
-  </svg>
+  <div class="ilha" aria-hidden="true">
+    <svg class="palmeira pixel" viewBox="0 0 130 150">
+      <path d="M58 150 Q66 92 84 52" stroke="#120822" stroke-width="13" fill="none"/>
+      <path d="M58 150 Q66 92 84 52" stroke="#8c6036" stroke-width="9" fill="none"/>
+      <g stroke="#120822" stroke-width="8" fill="none" stroke-linecap="round">
+        <path d="M84 52 Q48 30 16 44"/><path d="M84 52 Q62 18 34 12"/>
+        <path d="M84 52 Q88 16 112 8"/><path d="M84 52 Q116 34 126 58"/>
+        <path d="M84 52 Q108 52 122 76"/>
+      </g>
+      <g stroke="#2cb054" stroke-width="5" fill="none" stroke-linecap="round">
+        <path d="M84 52 Q48 30 16 44"/><path d="M84 52 Q62 18 34 12"/>
+        <path d="M84 52 Q88 16 112 8"/><path d="M84 52 Q116 34 126 58"/>
+        <path d="M84 52 Q108 52 122 76"/>
+      </g>
+      <circle cx="76" cy="60" r="8" fill="#785028" stroke="#120822" stroke-width="3"/>
+      <circle cx="92" cy="62" r="8" fill="#785028" stroke="#120822" stroke-width="3"/>
+    </svg>
+    <svg class="caveirinha pixel" viewBox="0 0 150 170">
+      <!-- caveirinha de capuz (mesmo personagem da prévia do CYD) -->
+      <path class="capuz-escuro" d="M38 168 L46 96 L104 96 L114 168 L96 156 L76 168 L56 156 Z" fill="#163a78" stroke="#120822" stroke-width="4"/>
+      <path class="capuz" d="M46 96 L104 96 L114 168 L96 156 L76 168 L56 156 L38 168 Z" fill="#2860c8" opacity=".0"/>
+      <ellipse cx="75" cy="118" rx="17" ry="24" fill="#1a0a30"/>
+      <g stroke="#faf6ea" stroke-width="5" fill="none">
+        <path d="M62 106 Q75 114 88 106"/><path d="M61 118 Q75 126 89 118"/><path d="M62 130 Q75 138 88 130"/>
+      </g>
+      <line x1="75" y1="98" x2="75" y2="140" stroke="#faf6ea" stroke-width="5"/>
+      <g> <!-- broche de abóbora -->
+        <ellipse cx="50" cy="104" rx="9" ry="8" fill="#f58a1c" stroke="#120822" stroke-width="3"/>
+        <rect x="48" y="92" width="4" height="6" fill="#468c32" stroke="#120822" stroke-width="2"/>
+      </g>
+      <g stroke="#120822" stroke-width="11" stroke-linecap="round">
+        <line x1="46" y1="104" x2="24" y2="132"/><line x1="104" y1="104" x2="128" y2="78"/>
+      </g>
+      <g stroke="#faf6ea" stroke-width="7" stroke-linecap="round">
+        <line x1="46" y1="104" x2="24" y2="132"/><line x1="104" y1="104" x2="128" y2="78"/>
+      </g>
+      <path class="capuz" d="M34 84 Q28 26 66 12 Q104 0 116 34 L132 44 L114 54 Q118 84 108 92 L42 92 Z"
+            fill="#2860c8" stroke="#120822" stroke-width="4"/>
+      <path class="capuz-escuro" d="M34 84 Q28 26 66 12 L58 92 L42 92 Z" fill="#163a78"/>
+      <ellipse cx="76" cy="56" rx="30" ry="32" fill="#1a0a30"/>
+      <ellipse cx="76" cy="58" rx="24" ry="27" fill="#faf6ea" stroke="#120822" stroke-width="3"/>
+      <ellipse cx="66" cy="56" rx="7" ry="9" fill="#080414"/>
+      <ellipse cx="87" cy="56" rx="7" ry="9" fill="#080414"/>
+      <circle class="olho" cx="66" cy="57" r="3.4" fill="#a848ff"/>
+      <circle class="olho" cx="87" cy="57" r="3.4" fill="#a848ff"/>
+      <circle cx="64.5" cy="54" r="1.4" fill="#fff"/><circle cx="85.5" cy="54" r="1.4" fill="#fff"/>
+      <path d="M73 70 L79 70 L76 64 Z" fill="#080414"/>
+      <path d="M63 74 Q76 83 89 74" stroke="#120822" stroke-width="3" fill="none"/>
+      <g stroke="#cac0b2" stroke-width="2">
+        <line x1="68" y1="78" x2="68" y2="82"/><line x1="74" y1="80" x2="74" y2="84"/>
+        <line x1="80" y1="80" x2="80" y2="84"/><line x1="86" y1="78" x2="86" y2="82"/>
+      </g>
+    </svg>
+    <div class="placa"><small>ilha de</small><span id="placa-nome">Dingoo</span></div>
+    <div class="areia"></div><div class="onda o1"></div><div class="onda o2"></div>
+  </div>
+  <a class="botao-vitrine" href="#vitrine">🛖 Ver a vitrine da ilha</a>
 </header>
 
 <div class="saldo-barra">
@@ -272,7 +301,7 @@
 </main>
 
 <footer>
-  <p>🏝️ <strong>NaufraGoo</strong> — um projeto de Rodrigo Ribeiro (dingo) com o dingoo · www.dingoblog.com</p>
+  <p>🏝️ <strong>NaufraGoo</strong> — um projeto de Rodrigo Ribeiro (dingo) com o dingoo · <a href="https://www.dingoblog.com">www.dingoblog.com</a></p>
   <p>Loja em fase de testes: compras simuladas no navegador, sem dinheiro de verdade e sem coletar dados.</p>
 </footer>
 
