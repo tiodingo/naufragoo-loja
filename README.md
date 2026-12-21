@@ -23,16 +23,21 @@ por agora** — nada de Pix, cartão ou pagamento: só GooCoin ganho jogando.
 1. Você joga no CYD e ganha GooCoin sobrevivendo na ilha (1 a cada 5 dias reais).
 2. Aqui na página você escolhe o item e a compra gera um **código de resgate**
    no formato `NG-<ITEM>-<4 caracteres>` (exemplo: `NG-MAC-7K2P`).
-3. O próximo passo do projeto é digitar esse código no jogo, no CYD, para o
-   item aparecer na ilha. **Essa ligação ainda não existe** — por enquanto a
-   compra na página é **simulada no seu navegador**: o saldo mostrado é só um
-   exemplo, não tem login, não tem pagamento e nenhum dado seu é coletado.
-4. Enquanto isso, a **lojinha dentro do próprio jogo** já funciona com o
+3. Na **página local do CYD** (a página com cara de ilha servida pelo próprio
+   aparelho), cole o código no campo de resgate: o item entra no jogo na hora
+   — acessório já sai vestido — e o código fica marcado como usado no
+   aparelho, valendo uma vez só.
+4. Sem enrolação sobre o que isso é: a compra aqui na página continua
+   **simulada no seu navegador** (saldo de exemplo, sem login, sem pagamento,
+   nenhum dado coletado) e o resgate no CYD é **validação local de formato**,
+   sem servidor conferindo a compra. O aparelho garante item conhecido,
+   formato certo e código usado uma vez só.
+5. A **lojinha dentro do próprio jogo** também funciona com o
    GooCoin de verdade do aparelho.
 
 A página local do jogo (servida pelo próprio CYD, com cara de ilha, para
-configurar nome do náufrago, cor do capuz, acessórios e clima) vai ter o link
-para esta loja.
+configurar nome do náufrago, cor do capuz, acessórios e clima) já tem o link
+para esta loja e o campo de resgate do código.
 
 ## Itens e preços
 
@@ -64,17 +69,18 @@ lanterna de coco (3 GooCoin) e amigo caranguejo (2 GooCoin).
 - Fala do náufrago em cima, logo abaixo da barra superior, para ler melhor.
 - Som nos toques e nas ações pela caixinha do CYD.
 - Lojinha dentro do jogo: compras testadas com GooCoin de teste.
-- Página local servida pelo CYD (rede própria do aparelho) para configurar
-  nome, capuz e acessórios — a escolha fica guardada.
+- Página local servida pelo CYD para configurar nome, capuz e acessórios —
+  a escolha fica guardada. Wi-Fi de casa salvo por ela, aparelho na rede de
+  casa com hora real (NTP) e estado de verdade na página.
 - Esta loja no GitHub, com vitrine, preços e compra simulada gerando código
-  de resgate.
+  de resgate, com a mesma capa da página local.
+- Link da loja na página local do CYD e **resgate do código nela**: item
+  liberado no jogo (acessório já vestido), código marcado como usado na
+  memória do aparelho. Validação local de formato, sem servidor.
 
 ### 🔧 Em andamento
 
-- Salvar o Wi-Fi de casa pela página local e conferir hora certa e clima real
-  chegando na ilha.
-- Publicar esta loja no GitHub Pages e colocar o link dela na página local
-  do jogo.
+- Conferir o clima real chegando na ilha (chuva na cidade = chuva no jogo).
 - Mais cenas da ilha: o mapa tem 63 cenas planejadas, 20 já na primeira
   versão do jogo.
 - Conferir a virada de dia e o GooCoin a cada 5 dias com o jogo ligado por
@@ -82,7 +88,8 @@ lanterna de coco (3 GooCoin) e amigo caranguejo (2 GooCoin).
 
 ### 🚧 Ainda não existe
 
-- Resgate de verdade: digitar o código da loja no CYD e o item aparecer.
+- Compra de verdade com servidor conferindo o código: hoje a compra é
+  simulada no navegador e o resgate valida só o formato, no aparelho.
 - Itens "em breve" da tabela acima dentro do jogo.
 - Dinheiro de verdade (Pix ou qualquer pagamento) — é só ideia para o futuro,
   se um dia fizer sentido.
@@ -112,10 +119,11 @@ conforme a ilha ganha vida.
   página local aberta e inspecionada pelo Rodrigo.
 - **85%** — loja subida para o GitHub com documentação e publicada no
   GitHub Pages.
-- **88%** — **status atual:** loja no ar com a mesma capa da página local
-  do CYD. Falta ligar o código de resgate ao jogo e deixar o náufrago
-  vivendo vários dias seguidos para conferir a virada de dia e a moeda
-  dos 5 dias.
+- **88%** — loja no ar com a mesma capa da página local do CYD.
+- **92%** — **status atual:** link da loja na página local do CYD e resgate
+  do código funcionando nela (item liberado, código usado uma vez só).
+  Falta deixar o náufrago vivendo vários dias seguidos para conferir a
+  virada de dia e a moeda dos 5 dias, e entrar mais cenas da ilha.
 
 ## Links
 

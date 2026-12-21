@@ -1,6 +1,6 @@
 {
   "como_ganhar": "1 GooCoin a cada 5 dias reais sobrevividos na ilha (no ESP32 CYD).",
-  "formato_codigo_resgate": "NG-<CODIGO_DO_ITEM>-<4 caracteres>, por exemplo NG-MAC-7K2P. O código é gerado na compra simulada da página e, no futuro, será digitado no jogo no CYD para liberar o item.",
+  "formato_codigo_resgate": "NG-<CODIGO_DO_ITEM>-<4 caracteres>, por exemplo NG-MAC-7K2P. O código é gerado na compra simulada da página e resgatado na página local do CYD: o item entra no jogo e o código fica marcado como usado no aparelho (validação local de formato, sem servidor).",
   "itens": [
     {
       "codigo": "RED",
@@ -95,5 +95,5 @@
   ],
   "loja": "NaufraGoo — Loja da Ilha",
   "moeda": "GooCoin",
-  "observacao": "Loja publicada para teste. A compra na página é simulada no navegador e gera código de resgate; a ligação com o CYD (digitar o código no jogo) é o próximo passo. Sem dinheiro de verdade por agora."
+  "observacao": "Loja publicada para teste. A compra na página é simulada no navegador e gera código de resgate; o resgate na página local do CYD já funciona (validação local de formato, código usado uma vez só). Sem dinheiro de verdade por agora."
 }

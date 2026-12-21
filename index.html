@@ -243,7 +243,7 @@
 <main>
   <section>
     <div class="aviso">
-      <p>⚓ <strong>Como a loja funciona (sem enrolação):</strong> o GooCoin é a moeda do jogo — você ganha <strong>1 GooCoin a cada 5 dias reais sobrevividos</strong> na ilha, lá no seu ESP32 CYD. Aqui na página, a compra por enquanto é <strong>simulada no seu navegador</strong>: o saldo acima é só um exemplo, não tem login, não tem pagamento de verdade e nenhum dado seu é coletado. Ao "comprar", a página gera um <strong>código de resgate</strong> — ligar esse código ao jogo no CYD (digitar o código lá e o item aparecer na ilha) é o <strong>próximo passo</strong> do projeto. Dinheiro de verdade, tipo Pix, é ideia para o futuro, se um dia fizer sentido.</p>
+      <p>⚓ <strong>Como a loja funciona (sem enrolação):</strong> o GooCoin é a moeda do jogo — você ganha <strong>1 GooCoin a cada 5 dias reais sobrevividos</strong> na ilha, lá no seu ESP32 CYD. Aqui na página, a compra por enquanto é <strong>simulada no seu navegador</strong>: o saldo acima é só um exemplo, não tem login, não tem pagamento de verdade e nenhum dado seu é coletado. Ao "comprar", a página gera um <strong>código de resgate</strong> — cole esse código na <strong>página local do CYD</strong> e o item entra no jogo na hora. É validação local de formato, sem servidor conferindo a compra. Dinheiro de verdade, tipo Pix, é ideia para o futuro, se um dia fizer sentido.</p>
     </div>
   </section>
 
@@ -255,8 +255,8 @@
   </section>
 
   <section>
-    <h2 class="pixel">🧭 Como vai funcionar</h2>
-    <p class="sub">O caminho completo, do jeito que está planejado:</p>
+    <h2 class="pixel">🧭 Como funciona</h2>
+    <p class="sub">O caminho completo:</p>
     <div class="passos">
       <div class="passo">
         <span class="num">1</span>
@@ -266,12 +266,12 @@
       <div class="passo">
         <span class="num">2</span>
         <h3>Compre aqui na loja</h3>
-        <p>A página do jogo no CYD vai ter o link para esta loja. Você escolhe o item, paga com GooCoin e recebe um código de resgate curtinho, no formato <strong class="pixel">NG-MAC-7K2P</strong>.</p>
+        <p>A página local do CYD tem o link para esta loja. Você escolhe o item, paga com GooCoin e recebe um código de resgate curtinho, no formato <strong class="pixel">NG-MAC-7K2P</strong>.</p>
       </div>
       <div class="passo">
         <span class="num">3</span>
         <h3>Resgate no CYD</h3>
-        <p>Digite o código no jogo e o item aparece na ilha: barraca montada, chapéu na cabeça, fogueira maior. <em>Esta ligação loja ↔ CYD é o próximo passo — hoje a compra aqui é só simulação.</em></p>
+        <p>Cole o código no campo de resgate da página local do CYD e o item aparece na ilha: barraca montada, chapéu na cabeça, fogueira maior. Cada código vale uma vez só. <em>A compra aqui é simulação e o resgate valida o formato no aparelho, sem servidor.</em></p>
       </div>
     </div>
   </section>
@@ -348,7 +348,7 @@ function toast(msg){
   toastTimer = setTimeout(function(){ t.classList.remove("mostrar"); }, 4200);
 }
 /* Código de resgate: NG-<código do item>-<4 caracteres>
-   Ex.: NG-MAC-7K2P (machado). É este formato que o CYD vai pedir no futuro. */
+   Ex.: NG-MAC-7K2P (machado). É este formato que a página local do CYD pede no resgate. */
 function gerarCodigo(item){
   var letras = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"; /* sem I, L, O, 0, 1 para não confundir na telinha */
   var fim = "";
@@ -377,7 +377,7 @@ function montarVitrine(){
       '<div class="comprado"' + (jaComprou ? ' style="display:block"' : "") + ">" +
         "Compra simulada feita! Seu código de resgate:" +
         '<span class="codigo pixel">' + (jaComprou ? compras[item.id] : "") + "</span>" +
-        "Guarde o código: quando a ligação com o CYD ficar pronta, é ele que você digita no jogo." +
+        "Cole o código no campo de resgate da página local do CYD para o item entrar na ilha." +
       "</div>";
     var botao = card.querySelector(".comprar");
     botao.addEventListener("click", function(){ comprar(item, card); });
