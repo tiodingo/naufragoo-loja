@@ -36,9 +36,20 @@ que faltavam foram geradas e integradas — lojinha (comprar item agora
 fala), horários do dia (manhã, meio-dia, tarde, pôr do sol, noite e
 madrugada, no sorteio espaçado sem spam), carinho ao tocar nele e
 caminhar tocando na areia. Total: **149 arquivos de voz embutidos,
-146 textos mapeados com voz exata**; nenhuma frase da lista ficou só
+150 textos mapeados com voz exata**; nenhuma frase da lista ficou só
 em texto. O APK `naufragoo-v21.apk` ainda é o anterior, sem essas 32
 vozes — rebuild do APK fica para depois.
+
+**Casamento fala↔áudio↔ação (24/12/2026, depois do teste do Rodrigo):**
+o áudio só toca se for a voz exata do texto do balão — acabou a voz
+genérica ("feliz", "tristeza"...) tocando por cima de outro texto, que
+era o defeito ("as escritas passam mas os áudios não batem"). Clique/
+comando (pescar, coco, fogueira, carinho, andar, pet, lojinha, cabana,
+sinal do navio) fala na hora a fala daquela ação, cortando a anterior;
+a fala ociosa por conta continua, espaçada e só com frases que condizem
+com o momento (horário, fome, sede, chuva, sorte do dia). Balão sem voz
+exata é só texto, sem áudio trocado vazando. Teste automático das 149
+vozes em `voz/teste-casamento-voz.py`; cache offline v23.
 
 ## Como instalar o APK de teste (família)
 

@@ -1,5 +1,5 @@
 /* NaufraGoo offline: guarda a ilha no aparelho depois da primeira abertura. */
-const CACHE = "naufragoo-v22";
+const CACHE = "naufragoo-v23";
 const ARQUIVOS = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon.svg"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting()));
