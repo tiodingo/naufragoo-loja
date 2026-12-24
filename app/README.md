@@ -24,14 +24,21 @@ sem internet depois da primeira abertura. Sem login, sem e-mail, sem senha.
 - Amigo caranguejo vira pet de verdade: segue o náufrago de ladinho pela ilha e nas atividades, aparece na cabana, reage ao toque pulando e com falinhas. (21/12/2026)
 
 Navio raro (6 a 15 min), falinhas sem spam nem repetição, 89 falas novas
-na voz clonada (total 117 arquivos; 113 textos com voz exata), seção para
+na voz clonada, seção para
 crianças neurodivergentes (rotina, calma, respirar fundo, cada um do seu
 jeitinho — sem promessa médica), acordar alegre/de mau humor variando,
 ronco e sem sono na cabana, personagem deitado melhorado (o mesmo
 caveirinha). Gerado dentro do gratuito do ElevenLabs (cerca de 2.948
-créditos estimados); o restante das frases ficou só em texto para gerar
-depois da renovação dos créditos. Lista completa em
-`voz/frases-propostas-v21.md`.
+créditos estimados). Lista completa em `voz/frases-propostas-v21.md`.
+
+**Vozes completas (24/12/2026, só no web por enquanto):** as 32 frases
+que faltavam foram geradas e integradas — lojinha (comprar item agora
+fala), horários do dia (manhã, meio-dia, tarde, pôr do sol, noite e
+madrugada, no sorteio espaçado sem spam), carinho ao tocar nele e
+caminhar tocando na areia. Total: **149 arquivos de voz embutidos,
+146 textos mapeados com voz exata**; nenhuma frase da lista ficou só
+em texto. O APK `naufragoo-v21.apk` ainda é o anterior, sem essas 32
+vozes — rebuild do APK fica para depois.
 
 ## Como instalar o APK de teste (família)
 
