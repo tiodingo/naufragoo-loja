@@ -51,6 +51,18 @@ com o momento (horário, fome, sede, chuva, sorte do dia). Balão sem voz
 exata é só texto, sem áudio trocado vazando. Teste automático das 149
 vozes em `voz/teste-casamento-voz.py`; cache offline v23.
 
+**Vozes de atividade (24/12/2026, só no web por enquanto):** as 49 falas
+de atividade que estavam só em texto ganharam áudio na voz clonada
+(cavar, construir, castelo, conchas, lenha, cabana, banho, secar,
+S.O.S., garrafa, estrelas, dançar, cantar, careta, plantar, gaivotas,
+acenar, cipó, desenhar, meditar, horizonte, futebol de coco, borboleta,
+sol, tesouro, rede, dançar na chuva, apatia e tristeza), geradas uma a
+uma e conferidas por transcrição. Total: **198 arquivos de voz
+embutidos, 199 textos mapeados com voz exata**; nenhuma fala de
+atividade ficou só em texto. Teste automático das 198 vozes em
+`voz/teste-casamento-voz.py`; cache offline v24. O APK continua o
+anterior — rebuild fica para depois.
+
 ## Como instalar o APK de teste (família)
 
 Arquivo: `naufragoo-v21.apk` (1.918.122 bytes, versão 2.1/versionCode 3, assinado
